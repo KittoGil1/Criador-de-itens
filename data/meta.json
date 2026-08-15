@@ -1,0 +1,7345 @@
+{
+  "sources": [
+    {
+      "name": "AD&D 2E — Livro do Mestre",
+      "role": "Núcleo clássico: Tabela 88, subtabelas, descrições, itens amaldiçoados e artefatos.",
+      "status": "404 entradas • 404 liberadas no sorteio",
+      "progress": 100
+    },
+    {
+      "name": "D&D — Enciclopédia de Regras",
+      "role": "Tipos de tesouro A–V, tabela principal, subtabelas e itens clássicos BECMI.",
+      "status": "227 entradas • 227 liberadas no sorteio",
+      "progress": 100
+    },
+    {
+      "name": "Magic Item Compendium",
+      "role": "Itens e propriedades de 3.5 com Item Level usado como sinal de potência para a faixa 1–36.",
+      "status": "656 entradas • 522 liberadas no sorteio",
+      "progress": 80
+    },
+    {
+      "name": "Pathfinder — Ultimate Equipment",
+      "role": "Grande corpus de armas, armaduras, propriedades, anéis, itens maravilhosos, amaldiçoados e artefatos.",
+      "status": "1038 entradas • 923 liberadas no sorteio",
+      "progress": 89
+    },
+    {
+      "name": "D&D 3.5 — Book of Exalted Deeds",
+      "role": "Itens exaltados, relíquias, propriedades sagradas e itens inteligentes.",
+      "status": "113 entradas • 111 liberadas no sorteio",
+      "progress": 98
+    },
+    {
+      "name": "D&D 3.0 — Book of Vile Darkness",
+      "role": "Itens vis, profanos, amaldiçoados e artefatos sombrios extraídos do bloco de magia.",
+      "status": "60 entradas • 49 liberadas no sorteio",
+      "progress": 82
+    },
+    {
+      "name": "13th Age — Book of Loot",
+      "role": "Itens temáticos e quirks normalizados da escala Adventurer/Champion/Epic para níveis 1–36.",
+      "status": "159 entradas • 159 liberadas no sorteio",
+      "progress": 100
+    },
+    {
+      "name": "The Griffon's Saddlebag — Book One",
+      "role": "Catálogo e índice do Book One, com entradas mecânicas e variantes preservadas por fonte.",
+      "status": "415 entradas • 335 liberadas no sorteio",
+      "progress": 81
+    },
+    {
+      "name": "Wondrous Items — Magic Mirrors",
+      "role": "Espelhos mágicos e a mecânica especial de proprietário/vínculo.",
+      "status": "27 entradas • 27 liberadas no sorteio",
+      "progress": 100
+    },
+    {
+      "name": "SAGA — Arsenal de Itens Mágicos",
+      "role": "Arsenal completo indexado. Entradas automáticas do PDF em duas colunas foram bloqueadas do sorteio até revisão; apenas conversões revisadas são entregues.",
+      "status": "1147 referências • 6 revisadas/liberadas no sorteio",
+      "progress": 1
+    },
+    {
+      "name": "SAGA — Grimório Básico",
+      "role": "Magias convertidas em pool de pergaminhos compatível com o catálogo.",
+      "status": "506 entradas • 506 liberadas no sorteio",
+      "progress": 100
+    },
+    {
+      "name": "SAGA — Grimório Avançado",
+      "role": "Caminhos secundários, encantamentos e invocações integrados ao pool de pergaminhos.",
+      "status": "376 entradas • 376 liberadas no sorteio",
+      "progress": 100
+    },
+    {
+      "name": "Daemon — Guia de Itens Mágicos",
+      "role": "Sumário A–Z do scan preservado como referências; verbetes OCR legíveis entram no sorteio.",
+      "status": "732 entradas • 3 liberadas no sorteio",
+      "progress": 0
+    },
+    {
+      "name": "Daemon — Gerador de Itens Mágicos",
+      "role": "Exemplos e princípios usados como base conceitual do gerador procedural.",
+      "status": "8 entradas • 8 liberadas no sorteio",
+      "progress": 100
+    }
+  ],
+  "table88": [
+    {
+      "min": 1,
+      "max": 20,
+      "label": "Poções e Óleos",
+      "category": "Poções e Óleos",
+      "table": "89"
+    },
+    {
+      "min": 21,
+      "max": 35,
+      "label": "Pergaminhos",
+      "category": "Pergaminhos",
+      "table": "90"
+    },
+    {
+      "min": 36,
+      "max": 40,
+      "label": "Anéis",
+      "category": "Anéis",
+      "table": "91"
+    },
+    {
+      "min": 41,
+      "max": 41,
+      "label": "Bastões",
+      "category": "Bastões",
+      "table": "92"
+    },
+    {
+      "min": 42,
+      "max": 42,
+      "label": "Cajados",
+      "category": "Cajados",
+      "table": "93"
+    },
+    {
+      "min": 43,
+      "max": 45,
+      "label": "Varinhas",
+      "category": "Varinhas",
+      "table": "94"
+    },
+    {
+      "min": 46,
+      "max": 46,
+      "label": "Livros, Manuais e Tomos",
+      "category": "Livros e Tomos",
+      "table": "95"
+    },
+    {
+      "min": 47,
+      "max": 48,
+      "label": "Joias, Joalheria e Filactérios",
+      "category": "Joias e Filactérios",
+      "table": "96"
+    },
+    {
+      "min": 49,
+      "max": 50,
+      "label": "Mantos e Robes",
+      "category": "Mantos e Robes",
+      "table": "97"
+    },
+    {
+      "min": 51,
+      "max": 52,
+      "label": "Botas, Braceletes e Luvas",
+      "category": "Botas, Braceletes e Luvas",
+      "table": "98"
+    },
+    {
+      "min": 53,
+      "max": 53,
+      "label": "Cintos, Chapéus e Elmos",
+      "category": "Cintos e Elmos",
+      "table": "99"
+    },
+    {
+      "min": 54,
+      "max": 55,
+      "label": "Bolsas, Garrafas, Algibeiras e Frascos",
+      "category": "Bolsas e Garrafas",
+      "table": "100"
+    },
+    {
+      "min": 56,
+      "max": 56,
+      "label": "Velas, Pós, Unguentos, Incensos e Pedras",
+      "category": "Pós e Pedras",
+      "table": "101"
+    },
+    {
+      "min": 57,
+      "max": 57,
+      "label": "Itens Domésticos e Ferramentas",
+      "category": "Itens Domésticos e Ferramentas",
+      "table": "102"
+    },
+    {
+      "min": 58,
+      "max": 58,
+      "label": "Instrumentos Musicais",
+      "category": "Instrumentos Musicais",
+      "table": "103"
+    },
+    {
+      "min": 59,
+      "max": 60,
+      "label": "Coisas Estranhas",
+      "category": "Coisas Estranhas",
+      "table": "104"
+    },
+    {
+      "min": 61,
+      "max": 75,
+      "label": "Armaduras e Escudos",
+      "category": "Armaduras e Escudos",
+      "table": "105–107"
+    },
+    {
+      "min": 76,
+      "max": 100,
+      "label": "Armas",
+      "category": "Armas",
+      "table": "108–110"
+    }
+  ],
+  "letters": {
+    "A": {
+      "kind": "Covil",
+      "chance": 30,
+      "text": "Quaisquer 3",
+      "parts": [
+        {
+          "count": 3,
+          "category": "all"
+        }
+      ]
+    },
+    "B": {
+      "kind": "Covil",
+      "chance": 10,
+      "text": "1 espada, arma variada ou armadura",
+      "parts": [
+        {
+          "count": 1,
+          "category": "weaponOrArmor"
+        }
+      ]
+    },
+    "C": {
+      "kind": "Covil",
+      "chance": 10,
+      "text": "Quaisquer 2",
+      "parts": [
+        {
+          "count": 2,
+          "category": "all"
+        }
+      ]
+    },
+    "D": {
+      "kind": "Covil",
+      "chance": 15,
+      "text": "Quaisquer 2 + 1 poção",
+      "parts": [
+        {
+          "count": 2,
+          "category": "all"
+        },
+        {
+          "count": 1,
+          "category": "Poções e Óleos"
+        }
+      ]
+    },
+    "E": {
+      "kind": "Covil",
+      "chance": 25,
+      "text": "Quaisquer 3 + 1 pergaminho",
+      "parts": [
+        {
+          "count": 3,
+          "category": "all"
+        },
+        {
+          "count": 1,
+          "category": "Pergaminhos"
+        }
+      ]
+    },
+    "F": {
+      "kind": "Covil",
+      "chance": 30,
+      "text": "1 poção + 1 pergaminho + 3 quaisquer, exceto armas",
+      "parts": [
+        {
+          "count": 1,
+          "category": "Poções e Óleos"
+        },
+        {
+          "count": 1,
+          "category": "Pergaminhos"
+        },
+        {
+          "count": 3,
+          "category": "nonWeapon"
+        }
+      ]
+    },
+    "G": {
+      "kind": "Covil",
+      "chance": 35,
+      "text": "Quaisquer 4 + 1 pergaminho",
+      "parts": [
+        {
+          "count": 4,
+          "category": "all"
+        },
+        {
+          "count": 1,
+          "category": "Pergaminhos"
+        }
+      ]
+    },
+    "H": {
+      "kind": "Covil",
+      "chance": 15,
+      "text": "1 poção + 1 pergaminho + quaisquer 4",
+      "parts": [
+        {
+          "count": 1,
+          "category": "Poções e Óleos"
+        },
+        {
+          "count": 1,
+          "category": "Pergaminhos"
+        },
+        {
+          "count": 4,
+          "category": "all"
+        }
+      ]
+    },
+    "I": {
+      "kind": "Covil",
+      "chance": 15,
+      "text": "Qualquer 1",
+      "parts": [
+        {
+          "count": 1,
+          "category": "all"
+        }
+      ]
+    },
+    "J": {
+      "kind": "Covil",
+      "chance": 0,
+      "text": "Nenhum item mágico",
+      "parts": []
+    },
+    "K": {
+      "kind": "Covil",
+      "chance": 0,
+      "text": "Nenhum item mágico",
+      "parts": []
+    },
+    "L": {
+      "kind": "Covil",
+      "chance": 0,
+      "text": "Nenhum item mágico",
+      "parts": []
+    },
+    "M": {
+      "kind": "Covil",
+      "chance": 0,
+      "text": "Nenhum item mágico",
+      "parts": []
+    },
+    "N": {
+      "kind": "Covil",
+      "chance": 40,
+      "text": "2d4 poções",
+      "dice": "2d4",
+      "diceCategory": "Poções e Óleos",
+      "parts": []
+    },
+    "O": {
+      "kind": "Covil",
+      "chance": 50,
+      "text": "1d4 pergaminhos",
+      "dice": "1d4",
+      "diceCategory": "Pergaminhos",
+      "parts": []
+    },
+    "P": {
+      "kind": "Carregado",
+      "chance": 0,
+      "text": "Nenhum item mágico",
+      "parts": []
+    },
+    "Q": {
+      "kind": "Carregado",
+      "chance": 0,
+      "text": "Nenhum item mágico",
+      "parts": []
+    },
+    "R": {
+      "kind": "Carregado",
+      "chance": 0,
+      "text": "Nenhum item mágico",
+      "parts": []
+    },
+    "S": {
+      "kind": "Carregado",
+      "chance": 0,
+      "text": "Nenhum item mágico",
+      "parts": []
+    },
+    "T": {
+      "kind": "Carregado",
+      "chance": 0,
+      "text": "Nenhum item mágico",
+      "parts": []
+    },
+    "U": {
+      "kind": "Carregado",
+      "chance": 2,
+      "text": "Qualquer 1",
+      "parts": [
+        {
+          "count": 1,
+          "category": "all"
+        }
+      ]
+    },
+    "V": {
+      "kind": "Carregado",
+      "chance": 5,
+      "text": "Qualquer 1",
+      "parts": [
+        {
+          "count": 1,
+          "category": "all"
+        }
+      ]
+    }
+  },
+  "rcMain": [
+    {
+      "min": 1,
+      "max": 25,
+      "label": "Poção",
+      "category": "Poções e Óleos"
+    },
+    {
+      "min": 26,
+      "max": 37,
+      "label": "Pergaminho",
+      "category": "Pergaminhos"
+    },
+    {
+      "min": 38,
+      "max": 46,
+      "label": "Varinha, Cajado ou Bastão",
+      "categories": [
+        "Varinhas",
+        "Cajados",
+        "Bastões"
+      ]
+    },
+    {
+      "min": 47,
+      "max": 52,
+      "label": "Anel",
+      "category": "Anéis"
+    },
+    {
+      "min": 53,
+      "max": 62,
+      "label": "Item Mágico Variado",
+      "categories": [
+        "Coisas Estranhas",
+        "Itens Domésticos e Ferramentas",
+        "Joias e Filactérios",
+        "Mantos e Robes",
+        "Botas, Braceletes e Luvas",
+        "Cintos e Elmos",
+        "Bolsas e Garrafas",
+        "Pós e Pedras",
+        "Instrumentos Musicais"
+      ]
+    },
+    {
+      "min": 63,
+      "max": 72,
+      "label": "Armadura ou Escudo",
+      "category": "Armaduras e Escudos"
+    },
+    {
+      "min": 73,
+      "max": 83,
+      "label": "Arma de Projétil ou Projétil",
+      "category": "Armas"
+    },
+    {
+      "min": 84,
+      "max": 92,
+      "label": "Espada",
+      "category": "Armas"
+    },
+    {
+      "min": 93,
+      "max": 100,
+      "label": "Arma Variada",
+      "category": "Armas"
+    }
+  ],
+  "forge": {
+    "bases": [
+      "Arma corpo a corpo",
+      "Arma de projétil",
+      "Armadura",
+      "Escudo",
+      "Anel",
+      "Amuleto",
+      "Manto",
+      "Botas",
+      "Luvas",
+      "Elmo",
+      "Cajado",
+      "Bastão",
+      "Varinha",
+      "Gema/Orbe",
+      "Ferramenta/Objeto"
+    ],
+    "powers": [
+      {
+        "name": "Acurácia",
+        "min": 1,
+        "effect": "O item melhora o THAC0 em +1; graus superiores podem chegar a +2 ou +3."
+      },
+      {
+        "name": "Impacto",
+        "min": 1,
+        "effect": "Soma +1 ao dano; em graus maiores pode adicionar um dado elemental ou mágico."
+      },
+      {
+        "name": "Proteção",
+        "min": 1,
+        "effect": "Melhora a CA em 1 contra uma classe de ataque coerente com o item."
+      },
+      {
+        "name": "Resistência",
+        "min": 5,
+        "effect": "Concede +1 ou +2 em um LP específico, definido pela afinidade do item."
+      },
+      {
+        "name": "Elemento",
+        "min": 5,
+        "effect": "Escolha fogo, frio, eletricidade, ácido ou energia sagrada/profana; aplica dano ou resistência temática."
+      },
+      {
+        "name": "Mobilidade",
+        "min": 7,
+        "effect": "Melhora Movimento, permite escalada, salto, natação ou voo limitado conforme o grau."
+      },
+      {
+        "name": "Ocultação",
+        "min": 7,
+        "effect": "Concede camuflagem, invisibilidade limitada ou penalidade aos ataques que dependem de visão."
+      },
+      {
+        "name": "Conjuração",
+        "min": 9,
+        "effect": "Armazena uma magia/ciclo compatível; ativação usa Ação de Batalha e pode consumir cargas."
+      },
+      {
+        "name": "Reação",
+        "min": 11,
+        "effect": "Permite uma defesa ou contragolpe usando a Reação, normalmente com usos diários."
+      },
+      {
+        "name": "Anulação",
+        "min": 15,
+        "effect": "Dissipa, absorve ou bloqueia uma categoria de magia; sempre requer limite de uso."
+      },
+      {
+        "name": "Transposição",
+        "min": 17,
+        "effect": "Teleporte curto, troca de posição ou passagem planar limitada."
+      },
+      {
+        "name": "Domínio",
+        "min": 21,
+        "effect": "Controla criatura/elemento/mente com LP apropriado e limite rigoroso de usos."
+      },
+      {
+        "name": "Milagre",
+        "min": 29,
+        "effect": "Efeito de escala lendária/artefato; deve criar uma complicação narrativa ou condição de uso."
+      }
+    ],
+    "limits": [
+      "3 cargas por dia",
+      "1 vez por dia",
+      "Só funciona contra um tipo de criatura",
+      "Exige palavra de comando",
+      "Exige vínculo de 24 horas",
+      "Consome uma carga que não se recupera automaticamente",
+      "Só funciona quando o portador está abaixo de metade dos PV",
+      "Só funciona fora de luz solar direta",
+      "Exige uma gema/componente raro para recarregar",
+      "Atrai atenção de uma entidade ou facção ligada à sua origem"
+    ],
+    "quirks": [
+      "brilha discretamente quando magia está próxima",
+      "fica gelado quando perigo se aproxima",
+      "sussurra em sonhos",
+      "muda de aparência conforme o humor do portador",
+      "recusa-se a funcionar para quem quebrou sua condição",
+      "deixa uma marca visual temporária após ser usado",
+      "possui um nome antigo inscrito em runas",
+      "reage à presença de itens da mesma origem"
+    ]
+  },
+  "itemCount": 5420,
+  "smartCount": 5128,
+  "version": "3.5-dois-criadores",
+  "coverage": [
+    {
+      "source": "AD&D 2E — Livro do Mestre",
+      "count": 336,
+      "smart": 336,
+      "statuses": {
+        "Convertido para AD&D 2.5e": 336
+      }
+    },
+    {
+      "source": "D&D — Enciclopédia de Regras",
+      "count": 190,
+      "smart": 190,
+      "statuses": {
+        "Convertido para AD&D 2.5e": 190
+      }
+    },
+    {
+      "source": "Magic Item Compendium",
+      "count": 645,
+      "smart": 511,
+      "statuses": {
+        "Convertido para AD&D 2.5e": 645
+      }
+    },
+    {
+      "source": "Pathfinder — Ultimate Equipment",
+      "count": 1177,
+      "smart": 1043,
+      "statuses": {
+        "Convertido para AD&D 2.5e": 1177
+      }
+    },
+    {
+      "source": "D&D 3.5 — Book of Exalted Deeds",
+      "count": 56,
+      "smart": 43,
+      "statuses": {
+        "Convertido para AD&D 2.5e": 56
+      }
+    },
+    {
+      "source": "D&D 3.0 — Book of Vile Darkness",
+      "count": 61,
+      "smart": 51,
+      "statuses": {
+        "Convertido para AD&D 2.5e": 61
+      }
+    },
+    {
+      "source": "13th Age — Book of Loot",
+      "count": 306,
+      "smart": 306,
+      "statuses": {
+        "Convertido para AD&D 2.5e": 306
+      }
+    },
+    {
+      "source": "The Griffon's Saddlebag — Book One",
+      "count": 360,
+      "smart": 359,
+      "statuses": {
+        "Convertido para AD&D 2.5e": 360
+      }
+    },
+    {
+      "source": "Wondrous Items — Magic Mirrors",
+      "count": 24,
+      "smart": 24,
+      "statuses": {
+        "Convertido para AD&D 2.5e": 24
+      }
+    },
+    {
+      "source": "SAGA — Arsenal de Itens Mágicos",
+      "count": 877,
+      "smart": 877,
+      "statuses": {
+        "Convertido para AD&D 2.5e": 877
+      }
+    },
+    {
+      "source": "SAGA — Grimório Básico",
+      "count": 549,
+      "smart": 549,
+      "statuses": {
+        "Convertido para AD&D 2.5e": 549
+      }
+    },
+    {
+      "source": "SAGA — Grimório Avançado",
+      "count": 288,
+      "smart": 288,
+      "statuses": {
+        "Convertido para AD&D 2.5e": 288
+      }
+    },
+    {
+      "source": "Daemon — Guia de Itens Mágicos",
+      "count": 540,
+      "smart": 540,
+      "statuses": {
+        "Convertido para AD&D 2.5e": 540
+      }
+    },
+    {
+      "source": "Daemon — Gerador de Itens Mágicos",
+      "count": 11,
+      "smart": 11,
+      "statuses": {
+        "Convertido para AD&D 2.5e": 11
+      }
+    }
+  ],
+  "originalEffectSchema": {
+    "originalEffect": "Texto do efeito na fonte, preservado na língua original.",
+    "originalLanguage": "pt ou en.",
+    "originalTranslation": "Tradução para PT-BR quando a fonte está em inglês; campo separado do efeito convertido.",
+    "effect": "Efeito convertido para AD&D 2.5e."
+  },
+  "dmgWorkshop": {
+    "source": "AD&D 2E — Livro do Mestre",
+    "sourcePages": "183–190",
+    "table88": [
+      {
+        "min": 1,
+        "max": 20,
+        "label": "Poções e Óleos",
+        "category": "Poções e Óleos",
+        "table": "89"
+      },
+      {
+        "min": 21,
+        "max": 35,
+        "label": "Pergaminhos",
+        "category": "Pergaminhos",
+        "table": "90"
+      },
+      {
+        "min": 36,
+        "max": 40,
+        "label": "Anéis",
+        "category": "Anéis",
+        "table": "91"
+      },
+      {
+        "min": 41,
+        "max": 41,
+        "label": "Bastões",
+        "category": "Bastões",
+        "table": "92"
+      },
+      {
+        "min": 42,
+        "max": 42,
+        "label": "Cajados",
+        "category": "Cajados",
+        "table": "93"
+      },
+      {
+        "min": 43,
+        "max": 45,
+        "label": "Varinhas",
+        "category": "Varinhas",
+        "table": "94"
+      },
+      {
+        "min": 46,
+        "max": 46,
+        "label": "Livros, Manuais e Tomos",
+        "category": "Livros e Tomos",
+        "table": "95"
+      },
+      {
+        "min": 47,
+        "max": 48,
+        "label": "Joias, Joalheria e Filactérios",
+        "category": "Joias e Filactérios",
+        "table": "96"
+      },
+      {
+        "min": 49,
+        "max": 50,
+        "label": "Mantos e Robes",
+        "category": "Mantos e Robes",
+        "table": "97"
+      },
+      {
+        "min": 51,
+        "max": 52,
+        "label": "Botas, Braceletes e Luvas",
+        "category": "Botas, Braceletes e Luvas",
+        "table": "98"
+      },
+      {
+        "min": 53,
+        "max": 53,
+        "label": "Cintos, Chapéus e Elmos",
+        "category": "Cintos e Elmos",
+        "table": "99"
+      },
+      {
+        "min": 54,
+        "max": 55,
+        "label": "Bolsas, Garrafas, Algibeiras e Frascos",
+        "category": "Bolsas e Garrafas",
+        "table": "100"
+      },
+      {
+        "min": 56,
+        "max": 56,
+        "label": "Velas, Pós, Unguentos, Incensos e Pedras",
+        "category": "Pós e Pedras",
+        "table": "101"
+      },
+      {
+        "min": 57,
+        "max": 57,
+        "label": "Itens Domésticos e Ferramentas",
+        "category": "Itens Domésticos e Ferramentas",
+        "table": "102"
+      },
+      {
+        "min": 58,
+        "max": 58,
+        "label": "Instrumentos Musicais",
+        "category": "Instrumentos Musicais",
+        "table": "103"
+      },
+      {
+        "min": 59,
+        "max": 60,
+        "label": "Coisas Estranhas",
+        "category": "Coisas Estranhas",
+        "table": "104"
+      },
+      {
+        "min": 61,
+        "max": 75,
+        "label": "Armaduras e Escudos",
+        "category": "Armaduras e Escudos",
+        "table": "105–107"
+      },
+      {
+        "min": 76,
+        "max": 100,
+        "label": "Armas",
+        "category": "Armas",
+        "table": "108–110"
+      }
+    ],
+    "tables": {
+      "89": {
+        "label": "Poções e Óleos",
+        "page": 183,
+        "die": 6,
+        "subtables": [
+          {
+            "id": "A",
+            "min": 1,
+            "max": 2,
+            "die": 20,
+            "entries": [
+              {
+                "min": 1,
+                "max": 1,
+                "name": "Controlar Animais"
+              },
+              {
+                "min": 2,
+                "max": 2,
+                "name": "Claraudiência"
+              },
+              {
+                "min": 3,
+                "max": 3,
+                "name": "Clarividência"
+              },
+              {
+                "min": 4,
+                "max": 4,
+                "name": "Escalada"
+              },
+              {
+                "min": 5,
+                "max": 6,
+                "name": "Ilusão"
+              },
+              {
+                "min": 7,
+                "max": 7,
+                "name": "Diminuição"
+              },
+              {
+                "min": 8,
+                "max": 8,
+                "name": "Controlar Dragões"
+              },
+              {
+                "min": 9,
+                "max": 9,
+                "name": "Elixir da Saúde"
+              },
+              {
+                "min": 10,
+                "max": 11,
+                "name": "Elixir da Loucura"
+              },
+              {
+                "min": 12,
+                "max": 12,
+                "name": "Elixir da Juventude"
+              },
+              {
+                "min": 13,
+                "max": 13,
+                "name": "Percepção Extra-sensorial"
+              },
+              {
+                "min": 14,
+                "max": 15,
+                "name": "Cura Extra"
+              },
+              {
+                "min": 16,
+                "max": 16,
+                "name": "Sopro-de-Dragão"
+              },
+              {
+                "min": 17,
+                "max": 17,
+                "name": "Resistência ao Fogo"
+              },
+              {
+                "min": 18,
+                "max": 18,
+                "name": "Vôo"
+              },
+              {
+                "min": 19,
+                "max": 19,
+                "name": "Forma Gasosa"
+              },
+              {
+                "min": 20,
+                "max": 20,
+                "name": "Escolha do Mestre"
+              }
+            ]
+          },
+          {
+            "id": "B",
+            "min": 3,
+            "max": 4,
+            "die": 20,
+            "entries": [
+              {
+                "min": 1,
+                "max": 1,
+                "name": "Controlar Gigantes"
+              },
+              {
+                "min": 2,
+                "max": 2,
+                "name": "Força de Gigante (Homem de Armas)"
+              },
+              {
+                "min": 3,
+                "max": 3,
+                "name": "Crescimento"
+              },
+              {
+                "min": 4,
+                "max": 5,
+                "name": "Cura"
+              },
+              {
+                "min": 6,
+                "max": 6,
+                "name": "Heroísmo (Homem de Armas)"
+              },
+              {
+                "min": 7,
+                "max": 7,
+                "name": "Controle Humano"
+              },
+              {
+                "min": 8,
+                "max": 8,
+                "name": "Invisibilidade"
+              },
+              {
+                "min": 9,
+                "max": 9,
+                "name": "Invulnerabilidade (Homem de Armas)"
+              },
+              {
+                "min": 10,
+                "max": 10,
+                "name": "Levitação"
+              },
+              {
+                "min": 11,
+                "max": 11,
+                "name": "Longevidade"
+              },
+              {
+                "min": 12,
+                "max": 12,
+                "name": "Óleo da Resistência ao Ácido"
+              },
+              {
+                "min": 13,
+                "max": 13,
+                "name": "Óleo de Desencantamento"
+              },
+              {
+                "min": 14,
+                "max": 14,
+                "name": "Óleo da Invulnerabilidade a Elementais"
+              },
+              {
+                "min": 15,
+                "max": 15,
+                "name": "Óleo da Eterealização"
+              },
+              {
+                "min": 16,
+                "max": 16,
+                "name": "Óleo das Chamas Ardentes"
+              },
+              {
+                "min": 17,
+                "max": 17,
+                "name": "Óleo do Fiasco"
+              },
+              {
+                "min": 18,
+                "max": 18,
+                "name": "Óleo do Impacto"
+              },
+              {
+                "min": 19,
+                "max": 19,
+                "name": "Óleo Escorregadio"
+              },
+              {
+                "min": 20,
+                "max": 20,
+                "name": "Escolha do Mestre"
+              }
+            ]
+          },
+          {
+            "id": "C",
+            "min": 5,
+            "max": 6,
+            "die": 20,
+            "entries": [
+              {
+                "min": 1,
+                "max": 1,
+                "name": "Óleo da Atemporalidade"
+              },
+              {
+                "min": 2,
+                "max": 2,
+                "name": "Essência da Fluência"
+              },
+              {
+                "min": 3,
+                "max": 3,
+                "name": "Essência do Amor"
+              },
+              {
+                "min": 4,
+                "max": 4,
+                "name": "Essência da Persuasão"
+              },
+              {
+                "min": 5,
+                "max": 5,
+                "name": "Essência da Gagueira"
+              },
+              {
+                "min": 6,
+                "max": 6,
+                "name": "Controle Vegetal"
+              },
+              {
+                "min": 7,
+                "max": 8,
+                "name": "Veneno"
+              },
+              {
+                "min": 9,
+                "max": 9,
+                "name": "Metamorfosear-se"
+              },
+              {
+                "min": 10,
+                "max": 10,
+                "name": "Nuances do Arco-íris"
+              },
+              {
+                "min": 11,
+                "max": 11,
+                "name": "Velocidade"
+              },
+              {
+                "min": 12,
+                "max": 13,
+                "name": "Super-heroísmo (Homem de Armas)"
+              },
+              {
+                "min": 14,
+                "max": 14,
+                "name": "Água Adocicada"
+              },
+              {
+                "min": 15,
+                "max": 15,
+                "name": "Localização de Tesouros"
+              },
+              {
+                "min": 16,
+                "max": 16,
+                "name": "Controle de Mortos-Vivos"
+              },
+              {
+                "min": 17,
+                "max": 17,
+                "name": "Ventriloquismo"
+              },
+              {
+                "min": 18,
+                "max": 18,
+                "name": "Vitalidade"
+              },
+              {
+                "min": 19,
+                "max": 19,
+                "name": "Respiração na Água"
+              },
+              {
+                "min": 20,
+                "max": 20,
+                "name": "Escolha do Mestre"
+              }
+            ]
+          }
+        ]
+      },
+      "90": {
+        "label": "Pergaminhos",
+        "page": 184,
+        "die": 6,
+        "subtables": [
+          {
+            "id": "A",
+            "min": 1,
+            "max": 4,
+            "die": 20,
+            "entries": [
+              {
+                "min": 1,
+                "max": 3,
+                "name": "1 magia — círculos 1–4"
+              },
+              {
+                "min": 4,
+                "max": 5,
+                "name": "1 magia — círculos 1–6"
+              },
+              {
+                "min": 6,
+                "max": 6,
+                "name": "1 magia — círculos 2–9 (divina 2–7)"
+              },
+              {
+                "min": 7,
+                "max": 7,
+                "name": "2 magias — círculos 1–4"
+              },
+              {
+                "min": 8,
+                "max": 8,
+                "name": "2 magias — círculos 2–9 (divina 2–7)"
+              },
+              {
+                "min": 9,
+                "max": 9,
+                "name": "3 magias — círculos 1–4"
+              },
+              {
+                "min": 10,
+                "max": 10,
+                "name": "3 magias — círculos 2–9 (divina 2–7)"
+              },
+              {
+                "min": 11,
+                "max": 11,
+                "name": "4 magias — círculos 1–6"
+              },
+              {
+                "min": 12,
+                "max": 12,
+                "name": "4 magias — círculos 1–8 (divina 1–6)"
+              },
+              {
+                "min": 13,
+                "max": 13,
+                "name": "5 magias — círculos 1–6"
+              },
+              {
+                "min": 14,
+                "max": 14,
+                "name": "5 magias — círculos 1–8 (divina 1–6)"
+              },
+              {
+                "min": 15,
+                "max": 15,
+                "name": "6 magias — círculos 1–6"
+              },
+              {
+                "min": 16,
+                "max": 16,
+                "name": "6 magias — círculos 3–8 (divina 3–6)"
+              },
+              {
+                "min": 17,
+                "max": 17,
+                "name": "7 magias — círculos 1–8"
+              },
+              {
+                "min": 18,
+                "max": 18,
+                "name": "7 magias — círculos 2–9 (divina 2–7)"
+              },
+              {
+                "min": 19,
+                "max": 19,
+                "name": "7 magias — círculos 4–9 (divina 4–7)"
+              },
+              {
+                "min": 20,
+                "max": 20,
+                "name": "Escolha do Mestre"
+              }
+            ]
+          },
+          {
+            "id": "B",
+            "min": 5,
+            "max": 6,
+            "die": 20,
+            "entries": [
+              {
+                "min": 1,
+                "max": 1,
+                "name": "Mapa"
+              },
+              {
+                "min": 2,
+                "max": 2,
+                "name": "Proteção — Ácido"
+              },
+              {
+                "min": 3,
+                "max": 3,
+                "name": "Proteção — Frio"
+              },
+              {
+                "min": 4,
+                "max": 4,
+                "name": "Proteção — Sopro-de-Dragão"
+              },
+              {
+                "min": 5,
+                "max": 5,
+                "name": "Proteção — Eletricidade"
+              },
+              {
+                "min": 6,
+                "max": 7,
+                "name": "Proteção — Elementais"
+              },
+              {
+                "min": 8,
+                "max": 8,
+                "name": "Proteção — Fogo"
+              },
+              {
+                "min": 9,
+                "max": 9,
+                "name": "Proteção — Gás"
+              },
+              {
+                "min": 10,
+                "max": 11,
+                "name": "Proteção — Licantropos"
+              },
+              {
+                "min": 12,
+                "max": 12,
+                "name": "Proteção — Mágica"
+              },
+              {
+                "min": 13,
+                "max": 13,
+                "name": "Proteção — Petrificação"
+              },
+              {
+                "min": 14,
+                "max": 14,
+                "name": "Proteção — Vegetais"
+              },
+              {
+                "min": 15,
+                "max": 15,
+                "name": "Proteção — Veneno"
+              },
+              {
+                "min": 16,
+                "max": 16,
+                "name": "Proteção — Possessão"
+              },
+              {
+                "min": 17,
+                "max": 17,
+                "name": "Proteção — Mortos-Vivos"
+              },
+              {
+                "min": 18,
+                "max": 18,
+                "name": "Proteção — Água"
+              },
+              {
+                "min": 19,
+                "max": 19,
+                "name": "Amaldiçoado"
+              },
+              {
+                "min": 20,
+                "max": 20,
+                "name": "Escolha do Mestre"
+              }
+            ]
+          }
+        ]
+      },
+      "91": {
+        "label": "Anéis",
+        "page": 184,
+        "die": 6,
+        "subtables": [
+          {
+            "id": "A",
+            "min": 1,
+            "max": 4,
+            "die": 20,
+            "entries": [
+              {
+                "min": 1,
+                "max": 1,
+                "name": "Cativar Animais"
+              },
+              {
+                "min": 2,
+                "max": 2,
+                "name": "Movimento Súbito"
+              },
+              {
+                "min": 3,
+                "max": 3,
+                "name": "Camaleão"
+              },
+              {
+                "min": 4,
+                "max": 4,
+                "name": "Inabilidade"
+              },
+              {
+                "min": 5,
+                "max": 5,
+                "name": "Contrariedade"
+              },
+              {
+                "min": 6,
+                "max": 7,
+                "name": "Desilusão"
+              },
+              {
+                "min": 8,
+                "max": 8,
+                "name": "Convocar Djinn"
+              },
+              {
+                "min": 9,
+                "max": 9,
+                "name": "Comandar Elementais"
+              },
+              {
+                "min": 10,
+                "max": 10,
+                "name": "Queda Suave"
+              },
+              {
+                "min": 11,
+                "max": 11,
+                "name": "Resistência ao Fogo"
+              },
+              {
+                "min": 12,
+                "max": 12,
+                "name": "Livre Ação"
+              },
+              {
+                "min": 13,
+                "max": 13,
+                "name": "Influenciar Humanos"
+              },
+              {
+                "min": 14,
+                "max": 14,
+                "name": "Invisibilidade"
+              },
+              {
+                "min": 15,
+                "max": 16,
+                "name": "Salto"
+              },
+              {
+                "min": 17,
+                "max": 17,
+                "name": "Controlar Mamíferos"
+              },
+              {
+                "min": 18,
+                "max": 18,
+                "name": "Escudo Mental"
+              },
+              {
+                "min": 19,
+                "max": 19,
+                "name": "Proteção"
+              },
+              {
+                "min": 20,
+                "max": 20,
+                "name": "Escolha do Mestre"
+              }
+            ]
+          },
+          {
+            "id": "B",
+            "min": 5,
+            "max": 6,
+            "die": 20,
+            "entries": [
+              {
+                "min": 1,
+                "max": 2,
+                "name": "Proteção"
+              },
+              {
+                "min": 3,
+                "max": 3,
+                "name": "Aríete, Anel do"
+              },
+              {
+                "min": 4,
+                "max": 4,
+                "name": "Regeneração"
+              },
+              {
+                "min": 5,
+                "max": 5,
+                "name": "Eletricidade"
+              },
+              {
+                "min": 6,
+                "max": 6,
+                "name": "Estrelas Cadentes"
+              },
+              {
+                "min": 7,
+                "max": 7,
+                "name": "Armazenar Magias"
+              },
+              {
+                "min": 8,
+                "max": 8,
+                "name": "Refletir Magias"
+              },
+              {
+                "min": 9,
+                "max": 9,
+                "name": "Sustentação"
+              },
+              {
+                "min": 10,
+                "max": 10,
+                "name": "Natação"
+              },
+              {
+                "min": 11,
+                "max": 11,
+                "name": "Telecinese"
+              },
+              {
+                "min": 12,
+                "max": 12,
+                "name": "Verdade"
+              },
+              {
+                "min": 13,
+                "max": 13,
+                "name": "Calor"
+              },
+              {
+                "min": 14,
+                "max": 14,
+                "name": "Andar na Água"
+              },
+              {
+                "min": 15,
+                "max": 15,
+                "name": "Fraqueza"
+              },
+              {
+                "min": 16,
+                "max": 16,
+                "name": "Desejos Múltiplos"
+              },
+              {
+                "min": 17,
+                "max": 17,
+                "name": "Três Desejos"
+              },
+              {
+                "min": 18,
+                "max": 18,
+                "name": "Arcano (Arcanos)"
+              },
+              {
+                "min": 19,
+                "max": 19,
+                "name": "Visão Contínua"
+              },
+              {
+                "min": 20,
+                "max": 20,
+                "name": "Escolha do Mestre"
+              }
+            ]
+          }
+        ]
+      },
+      "92": {
+        "label": "Bastões",
+        "page": 185,
+        "die": 20,
+        "entries": [
+          {
+            "min": 1,
+            "max": 2,
+            "name": "Absorção"
+          },
+          {
+            "min": 3,
+            "max": 4,
+            "name": "Prontidão"
+          },
+          {
+            "min": 5,
+            "max": 5,
+            "name": "Camaradagem (Sacerdote, Arcano, Ladino)"
+          },
+          {
+            "min": 6,
+            "max": 7,
+            "name": "Cancelamento"
+          },
+          {
+            "min": 8,
+            "max": 8,
+            "name": "Mangual"
+          },
+          {
+            "min": 9,
+            "max": 9,
+            "name": "Grande Poder (Homem de Armas)"
+          },
+          {
+            "min": 10,
+            "max": 10,
+            "name": "Transporte"
+          },
+          {
+            "min": 11,
+            "max": 11,
+            "name": "Ressurreição (Sacerdote)"
+          },
+          {
+            "min": 12,
+            "max": 12,
+            "name": "Obediência"
+          },
+          {
+            "min": 13,
+            "max": 14,
+            "name": "Segurança"
+          },
+          {
+            "min": 15,
+            "max": 16,
+            "name": "Destruição (Sacerdote, Arcano)"
+          },
+          {
+            "min": 17,
+            "max": 17,
+            "name": "Esplendor"
+          },
+          {
+            "min": 18,
+            "max": 19,
+            "name": "Terror"
+          },
+          {
+            "min": 20,
+            "max": 20,
+            "name": "Escolha do Mestre"
+          }
+        ]
+      },
+      "93": {
+        "label": "Cajados",
+        "page": 185,
+        "die": 20,
+        "entries": [
+          {
+            "min": 1,
+            "max": 2,
+            "name": "Maça"
+          },
+          {
+            "min": 3,
+            "max": 3,
+            "name": "Comando (Sacerdote, Arcano)"
+          },
+          {
+            "min": 4,
+            "max": 5,
+            "name": "Cura (Sacerdote)"
+          },
+          {
+            "min": 6,
+            "max": 6,
+            "name": "Mago (Arcano)"
+          },
+          {
+            "min": 7,
+            "max": 7,
+            "name": "Poder (Arcano)"
+          },
+          {
+            "min": 8,
+            "max": 8,
+            "name": "Serpente (Sacerdote)"
+          },
+          {
+            "min": 9,
+            "max": 10,
+            "name": "Arremesso (Sacerdote)"
+          },
+          {
+            "min": 11,
+            "max": 12,
+            "name": "Lança"
+          },
+          {
+            "min": 13,
+            "max": 14,
+            "name": "Golpeador (Sacerdote, Arcano)"
+          },
+          {
+            "min": 15,
+            "max": 15,
+            "name": "Enxame (Sacerdote, Arcano)"
+          },
+          {
+            "min": 16,
+            "max": 16,
+            "name": "Trovões e Relâmpagos"
+          },
+          {
+            "min": 17,
+            "max": 18,
+            "name": "Envelhecimento"
+          },
+          {
+            "min": 19,
+            "max": 19,
+            "name": "Florestas (Druida)"
+          },
+          {
+            "min": 20,
+            "max": 20,
+            "name": "Escolha do Mestre"
+          }
+        ]
+      },
+      "94": {
+        "label": "Varinhas",
+        "page": 185,
+        "die": 20,
+        "entries": [
+          {
+            "min": 1,
+            "max": 1,
+            "name": "Conjuração",
+            "xp": "7.000"
+          },
+          {
+            "min": 2,
+            "max": 2,
+            "name": "Terra e Pedras",
+            "xp": "1.000"
+          },
+          {
+            "min": 3,
+            "max": 3,
+            "name": "Detecção de Inimigos",
+            "xp": "2.000"
+          },
+          {
+            "min": 4,
+            "max": 4,
+            "name": "Pavor (Sacerdote, Arcano)",
+            "xp": "3.000"
+          },
+          {
+            "min": 5,
+            "max": 5,
+            "name": "Fogo (Arcano)",
+            "xp": "4.500"
+          },
+          {
+            "min": 6,
+            "max": 6,
+            "name": "Antifogo",
+            "xp": "1.500"
+          },
+          {
+            "min": 7,
+            "max": 7,
+            "name": "Gelo (Sacerdote)",
+            "xp": "6.000"
+          },
+          {
+            "min": 8,
+            "max": 8,
+            "name": "Iluminação",
+            "xp": "2.000"
+          },
+          {
+            "min": 9,
+            "max": 9,
+            "name": "Ilusão (Arcano)",
+            "xp": "3.000"
+          },
+          {
+            "min": 10,
+            "max": 10,
+            "name": "Relâmpagos (Arcano)",
+            "xp": "4.000"
+          },
+          {
+            "min": 11,
+            "max": 11,
+            "name": "Detectar Magias",
+            "xp": "2.500"
+          },
+          {
+            "min": 12,
+            "max": 12,
+            "name": "Dardos Místicos",
+            "xp": "4.000"
+          },
+          {
+            "min": 13,
+            "max": 13,
+            "name": "Detectar Metais e Minerais",
+            "xp": "1.500"
+          },
+          {
+            "min": 14,
+            "max": 14,
+            "name": "Anulação",
+            "xp": "3.500"
+          },
+          {
+            "min": 15,
+            "max": 15,
+            "name": "Paralisação (Arcano)",
+            "xp": "1.500"
+          },
+          {
+            "min": 16,
+            "max": 16,
+            "name": "Transformação (Arcano)",
+            "xp": "3.500"
+          },
+          {
+            "min": 17,
+            "max": 17,
+            "name": "Localizar Portas e Armadilhas Secretas",
+            "xp": "5.000"
+          },
+          {
+            "min": 18,
+            "max": 18,
+            "name": "Alteração do Tamanho",
+            "xp": "3.000"
+          },
+          {
+            "min": 19,
+            "max": 19,
+            "name": "Maravilhas",
+            "xp": "6.000"
+          },
+          {
+            "min": 20,
+            "max": 20,
+            "name": "Escolha do Mestre",
+            "xp": "—"
+          }
+        ]
+      },
+      "95": {
+        "label": "Livros, Manuais e Tomos",
+        "page": 185,
+        "die": 20,
+        "entries": [
+          {
+            "min": 1,
+            "max": 3,
+            "name": "Livro Abençoado de Boccob"
+          },
+          {
+            "min": 4,
+            "max": 4,
+            "name": "Livro dos Grandes Feitos"
+          },
+          {
+            "min": 5,
+            "max": 5,
+            "name": "Livro das Magias Infinitas"
+          },
+          {
+            "min": 6,
+            "max": 6,
+            "name": "Livro da Escuridão Perversa"
+          },
+          {
+            "min": 7,
+            "max": 7,
+            "name": "Livro da Conjuração Benéfica"
+          },
+          {
+            "min": 8,
+            "max": 8,
+            "name": "Livro da Rendição"
+          },
+          {
+            "min": 9,
+            "max": 9,
+            "name": "Livro da Magia Prateada"
+          },
+          {
+            "min": 10,
+            "max": 10,
+            "name": "Manual da Saúde Corporal"
+          },
+          {
+            "min": 11,
+            "max": 11,
+            "name": "Manual do Bom Exercício"
+          },
+          {
+            "min": 12,
+            "max": 12,
+            "name": "Manual dos Golens"
+          },
+          {
+            "min": 13,
+            "max": 13,
+            "name": "Manual das Armas"
+          },
+          {
+            "min": 14,
+            "max": 14,
+            "name": "Manual da Rapidez de Movimentos"
+          },
+          {
+            "min": 15,
+            "max": 15,
+            "name": "Manual do Roubo Perfeito"
+          },
+          {
+            "min": 16,
+            "max": 16,
+            "name": "Tomo dos Grandes Pensamentos"
+          },
+          {
+            "min": 17,
+            "max": 17,
+            "name": "Tomo da Liderança e Influência"
+          },
+          {
+            "min": 18,
+            "max": 18,
+            "name": "Tomo da Compreensão"
+          },
+          {
+            "min": 19,
+            "max": 19,
+            "name": "Grimório do Vácuo"
+          },
+          {
+            "min": 20,
+            "max": 20,
+            "name": "Escolha do Mestre"
+          }
+        ]
+      },
+      "96": {
+        "label": "Joias, Joalheria e Filactérios",
+        "page": 186,
+        "die": 6,
+        "subtables": [
+          {
+            "id": "A",
+            "min": 1,
+            "max": 3,
+            "die": 20,
+            "entries": [
+              {
+                "min": 1,
+                "max": 1,
+                "name": "Amuleto da Localização Inevitável"
+              },
+              {
+                "min": 2,
+                "max": 2,
+                "name": "Amuleto da Proteção do Espírito"
+              },
+              {
+                "min": 3,
+                "max": 3,
+                "name": "Amuleto dos Planos"
+              },
+              {
+                "min": 4,
+                "max": 4,
+                "name": "Amuleto de Proteção contra Localização e Detecção"
+              },
+              {
+                "min": 5,
+                "max": 5,
+                "name": "Amuleto contra Mortos-Vivos"
+              },
+              {
+                "min": 6,
+                "max": 6,
+                "name": "Contas de Força"
+              },
+              {
+                "min": 7,
+                "max": 7,
+                "name": "Broche do Escudo"
+              },
+              {
+                "min": 8,
+                "max": 8,
+                "name": "Gema da Claridade"
+              },
+              {
+                "min": 9,
+                "max": 9,
+                "name": "Gema da Luz Interior"
+              },
+              {
+                "min": 10,
+                "max": 10,
+                "name": "Gema da Visão"
+              },
+              {
+                "min": 11,
+                "max": 11,
+                "name": "Joia dos Ataques"
+              },
+              {
+                "min": 12,
+                "max": 12,
+                "name": "Joia da Perfeição"
+              },
+              {
+                "min": 13,
+                "max": 13,
+                "name": "Medalhão de Percepção Extra-sensorial"
+              },
+              {
+                "min": 14,
+                "max": 14,
+                "name": "Medalhão da Projeção dos Pensamentos"
+              },
+              {
+                "min": 15,
+                "max": 15,
+                "name": "Colar da Adaptação"
+              },
+              {
+                "min": 16,
+                "max": 17,
+                "name": "Colar dos Projéteis"
+              },
+              {
+                "min": 18,
+                "max": 18,
+                "name": "Rosário de Oração"
+              },
+              {
+                "min": 19,
+                "max": 19,
+                "name": "Colar do Enforcado"
+              },
+              {
+                "min": 20,
+                "max": 20,
+                "name": "Escolha do Mestre"
+              }
+            ]
+          },
+          {
+            "id": "B",
+            "min": 4,
+            "max": 6,
+            "die": 20,
+            "entries": [
+              {
+                "min": 1,
+                "max": 1,
+                "name": "Pérola do Poder"
+              },
+              {
+                "min": 2,
+                "max": 2,
+                "name": "Pérola da Sirine"
+              },
+              {
+                "min": 3,
+                "max": 3,
+                "name": "Pérola da Sabedoria"
+              },
+              {
+                "min": 4,
+                "max": 4,
+                "name": "Periapto do Apodrecimento"
+              },
+              {
+                "min": 5,
+                "max": 5,
+                "name": "Periapto da Saúde"
+              },
+              {
+                "min": 6,
+                "max": 6,
+                "name": "Periapto de Resistência a Veneno"
+              },
+              {
+                "min": 7,
+                "max": 7,
+                "name": "Periapto da Cicatrização"
+              },
+              {
+                "min": 8,
+                "max": 8,
+                "name": "Filactério da Fé"
+              },
+              {
+                "min": 9,
+                "max": 9,
+                "name": "Filactério da Longa Vida"
+              },
+              {
+                "min": 10,
+                "max": 10,
+                "name": "Filactério da Atenção dos Monstros"
+              },
+              {
+                "min": 11,
+                "max": 11,
+                "name": "Escaravelho da Morte"
+              },
+              {
+                "min": 12,
+                "max": 12,
+                "name": "Escaravelho de Enfurecer Inimigos"
+              },
+              {
+                "min": 13,
+                "max": 13,
+                "name": "Escaravelho da Insanidade"
+              },
+              {
+                "min": 14,
+                "max": 14,
+                "name": "Escaravelho da Proteção"
+              },
+              {
+                "min": 15,
+                "max": 15,
+                "name": "Escaravelho contra Golens"
+              },
+              {
+                "min": 16,
+                "max": 16,
+                "name": "Talismã da Pura Bondade"
+              },
+              {
+                "min": 17,
+                "max": 17,
+                "name": "Talismã da Esfera"
+              },
+              {
+                "min": 18,
+                "max": 18,
+                "name": "Talismã do Grande Mal"
+              },
+              {
+                "min": 19,
+                "max": 19,
+                "name": "Talismã de Zagy"
+              },
+              {
+                "min": 20,
+                "max": 20,
+                "name": "Escolha do Mestre"
+              }
+            ]
+          }
+        ]
+      },
+      "97": {
+        "label": "Mantos e Robes",
+        "page": 186,
+        "die": 20,
+        "entries": [
+          {
+            "min": 1,
+            "max": 1,
+            "name": "Manto da Aranha"
+          },
+          {
+            "min": 2,
+            "max": 2,
+            "name": "Manto do Deslocamento"
+          },
+          {
+            "min": 3,
+            "max": 4,
+            "name": "Manto dos Elfos"
+          },
+          {
+            "min": 5,
+            "max": 5,
+            "name": "Manto Venenoso"
+          },
+          {
+            "min": 6,
+            "max": 8,
+            "name": "Manto da Proteção"
+          },
+          {
+            "min": 9,
+            "max": 9,
+            "name": "Manto do Morcego"
+          },
+          {
+            "min": 10,
+            "max": 10,
+            "name": "Manto da Arraia Gigante"
+          },
+          {
+            "min": 11,
+            "max": 11,
+            "name": "Robe do Arquimago"
+          },
+          {
+            "min": 12,
+            "max": 12,
+            "name": "Robe da Camuflagem"
+          },
+          {
+            "min": 13,
+            "max": 13,
+            "name": "Robe dos Olhos"
+          },
+          {
+            "min": 14,
+            "max": 14,
+            "name": "Robe da Fraqueza"
+          },
+          {
+            "min": 15,
+            "max": 15,
+            "name": "Robe das Cores Cintilantes"
+          },
+          {
+            "min": 16,
+            "max": 16,
+            "name": "Robe das Estrelas"
+          },
+          {
+            "min": 17,
+            "max": 18,
+            "name": "Robe dos Itens Úteis"
+          },
+          {
+            "min": 19,
+            "max": 19,
+            "name": "Robe dos Vermes"
+          },
+          {
+            "min": 20,
+            "max": 20,
+            "name": "Escolha do Mestre"
+          }
+        ]
+      },
+      "98": {
+        "label": "Botas, Braceletes e Luvas",
+        "page": 186,
+        "die": 20,
+        "entries": [
+          {
+            "min": 1,
+            "max": 1,
+            "name": "Botas Dançantes"
+          },
+          {
+            "min": 2,
+            "max": 2,
+            "name": "Botas dos Elfos"
+          },
+          {
+            "min": 3,
+            "max": 3,
+            "name": "Botas de Levitação"
+          },
+          {
+            "min": 4,
+            "max": 4,
+            "name": "Botas da Velocidade"
+          },
+          {
+            "min": 5,
+            "max": 5,
+            "name": "Botas de Caminhar e Pular"
+          },
+          {
+            "min": 6,
+            "max": 6,
+            "name": "Botas do Norte"
+          },
+          {
+            "min": 7,
+            "max": 7,
+            "name": "Botas de Rastros Variados"
+          },
+          {
+            "min": 8,
+            "max": 8,
+            "name": "Botas Aladas"
+          },
+          {
+            "min": 9,
+            "max": 9,
+            "name": "Braceletes do Arqueiro"
+          },
+          {
+            "min": 10,
+            "max": 10,
+            "name": "Braceletes da Natureza"
+          },
+          {
+            "min": 11,
+            "max": 12,
+            "name": "Braceletes de Defesa"
+          },
+          {
+            "min": 13,
+            "max": 13,
+            "name": "Braceletes da Vulnerabilidade"
+          },
+          {
+            "min": 14,
+            "max": 14,
+            "name": "Manoplas da Destreza"
+          },
+          {
+            "min": 15,
+            "max": 15,
+            "name": "Manoplas da Descoordenação"
+          },
+          {
+            "min": 16,
+            "max": 16,
+            "name": "Manoplas da Força de Ogro"
+          },
+          {
+            "min": 17,
+            "max": 17,
+            "name": "Manoplas de Nadar e Escalar"
+          },
+          {
+            "min": 18,
+            "max": 18,
+            "name": "Luvas de Apanhar Projéteis"
+          },
+          {
+            "min": 19,
+            "max": 19,
+            "name": "Sandálias da Aranha"
+          },
+          {
+            "min": 20,
+            "max": 20,
+            "name": "Escolha do Mestre"
+          }
+        ]
+      },
+      "99": {
+        "label": "Cintos, Chapéus e Elmos",
+        "page": 187,
+        "die": 20,
+        "entries": [
+          {
+            "min": 1,
+            "max": 3,
+            "name": "Cinturão dos Anões"
+          },
+          {
+            "min": 4,
+            "max": 4,
+            "name": "Cinturão da Feminilidade/Masculinidade"
+          },
+          {
+            "min": 5,
+            "max": 6,
+            "name": "Cinturão da Força de Gigante"
+          },
+          {
+            "min": 7,
+            "max": 9,
+            "name": "Cinturão dos Muitos Bolsos"
+          },
+          {
+            "min": 10,
+            "max": 10,
+            "name": "Chapéu do Disfarce"
+          },
+          {
+            "min": 11,
+            "max": 11,
+            "name": "Chapéu da Estupidez"
+          },
+          {
+            "min": 12,
+            "max": 12,
+            "name": "Elmo Brilhante"
+          },
+          {
+            "min": 13,
+            "max": 14,
+            "name": "Elmo de Entender Línguas e Ler Magias"
+          },
+          {
+            "min": 15,
+            "max": 15,
+            "name": "Elmo da Tendência Oposta"
+          },
+          {
+            "min": 16,
+            "max": 16,
+            "name": "Elmo da Telepatia"
+          },
+          {
+            "min": 17,
+            "max": 17,
+            "name": "Elmo da Teleportação"
+          },
+          {
+            "min": 18,
+            "max": 19,
+            "name": "Elmo da Ação Aquática"
+          },
+          {
+            "min": 20,
+            "max": 20,
+            "name": "Escolha do Mestre"
+          }
+        ]
+      },
+      "100": {
+        "label": "Bolsas, Garrafas, Algibeiras e Frascos",
+        "page": 187,
+        "die": 20,
+        "entries": [
+          {
+            "min": 1,
+            "max": 1,
+            "name": "Jarro de Alquimia"
+          },
+          {
+            "min": 2,
+            "max": 2,
+            "name": "Bolsa de Feijões"
+          },
+          {
+            "min": 3,
+            "max": 3,
+            "name": "Bolsa Devoradora"
+          },
+          {
+            "min": 4,
+            "max": 7,
+            "name": "Bolsa do Espaço Infinito"
+          },
+          {
+            "min": 8,
+            "max": 8,
+            "name": "Bolsa da Transmutação"
+          },
+          {
+            "min": 9,
+            "max": 9,
+            "name": "Bolsa de Truques"
+          },
+          {
+            "min": 10,
+            "max": 10,
+            "name": "Frasco de Muitas Poções"
+          },
+          {
+            "min": 11,
+            "max": 11,
+            "name": "Bolsa Perpetuamente Cheia de Bucknard"
+          },
+          {
+            "min": 12,
+            "max": 12,
+            "name": "Garrafa da Água Infinita"
+          },
+          {
+            "min": 13,
+            "max": 13,
+            "name": "Garrafa do Efreeti"
+          },
+          {
+            "min": 14,
+            "max": 14,
+            "name": "Garrafa da Fumaça Eterna"
+          },
+          {
+            "min": 15,
+            "max": 15,
+            "name": "Frasco das Maldições"
+          },
+          {
+            "min": 16,
+            "max": 16,
+            "name": "Sacola Prestativa de Heward"
+          },
+          {
+            "min": 17,
+            "max": 17,
+            "name": "Frasco de Ferro"
+          },
+          {
+            "min": 18,
+            "max": 18,
+            "name": "Buraco Portátil"
+          },
+          {
+            "min": 19,
+            "max": 19,
+            "name": "Algibeira do Acesso"
+          },
+          {
+            "min": 20,
+            "max": 20,
+            "name": "Escolha do Mestre"
+          }
+        ]
+      },
+      "101": {
+        "label": "Velas, Pós, Unguentos, Incensos e Pedras",
+        "page": 187,
+        "die": 20,
+        "entries": [
+          {
+            "min": 1,
+            "max": 1,
+            "name": "Vela da Invocação",
+            "xp": "1.000"
+          },
+          {
+            "min": 2,
+            "max": 2,
+            "name": "Poeira do Aparecimento",
+            "xp": "1.000"
+          },
+          {
+            "min": 3,
+            "max": 3,
+            "name": "Poeira do Desaparecimento",
+            "xp": "2.000"
+          },
+          {
+            "min": 4,
+            "max": 4,
+            "name": "Poeira da Seca",
+            "xp": "1.000"
+          },
+          {
+            "min": 5,
+            "max": 5,
+            "name": "Poeira da Ilusão",
+            "xp": "1.000"
+          },
+          {
+            "min": 6,
+            "max": 6,
+            "name": "Poeira sem Rastros",
+            "xp": "500"
+          },
+          {
+            "min": 7,
+            "max": 7,
+            "name": "Poeira de Espirros e Tosse",
+            "xp": "—"
+          },
+          {
+            "min": 8,
+            "max": 8,
+            "name": "Incenso da Meditação",
+            "xp": "500"
+          },
+          {
+            "min": 9,
+            "max": 9,
+            "name": "Incenso da Obsessão",
+            "xp": "—"
+          },
+          {
+            "min": 10,
+            "max": 10,
+            "name": "Pedras Iônicas",
+            "xp": "300*"
+          },
+          {
+            "min": 11,
+            "max": 11,
+            "name": "Unguento de Keoghtom",
+            "xp": "500"
+          },
+          {
+            "min": 12,
+            "max": 12,
+            "name": "Pigmentos Maravilhosos de Nolzur",
+            "xp": "500*"
+          },
+          {
+            "min": 13,
+            "max": 13,
+            "name": "Pedra Filosofal",
+            "xp": "1.000"
+          },
+          {
+            "min": 14,
+            "max": 14,
+            "name": "Pólvora",
+            "xp": "—"
+          },
+          {
+            "min": 15,
+            "max": 15,
+            "name": "Cola Soberana",
+            "xp": "1.000"
+          },
+          {
+            "min": 16,
+            "max": 16,
+            "name": "Pedra de Controlar Elementais da Terra",
+            "xp": "1.500"
+          },
+          {
+            "min": 17,
+            "max": 17,
+            "name": "Pedra da Sorte",
+            "xp": "1.000"
+          },
+          {
+            "min": 18,
+            "max": 18,
+            "name": "Pedra do Peso",
+            "xp": "—"
+          },
+          {
+            "min": 19,
+            "max": 19,
+            "name": "Solvente Universal",
+            "xp": "1.000"
+          },
+          {
+            "min": 20,
+            "max": 20,
+            "name": "Escolha do Mestre",
+            "xp": "—"
+          }
+        ]
+      },
+      "102": {
+        "label": "Itens Domésticos e Ferramentas",
+        "page": 187,
+        "die": 20,
+        "entries": [
+          {
+            "min": 1,
+            "max": 1,
+            "name": "Braseiro de Comandar Elementais do Fogo"
+          },
+          {
+            "min": 2,
+            "max": 2,
+            "name": "Braseiro da Fumaça do Sonho"
+          },
+          {
+            "min": 3,
+            "max": 3,
+            "name": "Vassoura de Ataque"
+          },
+          {
+            "min": 4,
+            "max": 4,
+            "name": "Vassoura Voadora"
+          },
+          {
+            "min": 5,
+            "max": 5,
+            "name": "Tapete Voador"
+          },
+          {
+            "min": 6,
+            "max": 6,
+            "name": "Picareta dos Titãs"
+          },
+          {
+            "min": 7,
+            "max": 7,
+            "name": "Maleta dos Titãs"
+          },
+          {
+            "min": 8,
+            "max": 8,
+            "name": "Espelho do Aprisionamento"
+          },
+          {
+            "min": 9,
+            "max": 9,
+            "name": "Espelho do Poder Mental"
+          },
+          {
+            "min": 10,
+            "max": 10,
+            "name": "Espelho da Oposição"
+          },
+          {
+            "min": 11,
+            "max": 11,
+            "name": "Colher de Murlynd"
+          },
+          {
+            "min": 12,
+            "max": 13,
+            "name": "Corda de Escalar"
+          },
+          {
+            "min": 14,
+            "max": 14,
+            "name": "Corda de Constrição"
+          },
+          {
+            "min": 15,
+            "max": 15,
+            "name": "Corda de Enlaçamento"
+          },
+          {
+            "min": 16,
+            "max": 16,
+            "name": "Tapete da Asfixia"
+          },
+          {
+            "min": 17,
+            "max": 17,
+            "name": "Tapete das Boas-vindas"
+          },
+          {
+            "min": 18,
+            "max": 18,
+            "name": "Serra dos Cortes Fabulosos"
+          },
+          {
+            "min": 19,
+            "max": 19,
+            "name": "Pá Colossal"
+          },
+          {
+            "min": 20,
+            "max": 20,
+            "name": "Escolha do Mestre"
+          }
+        ]
+      },
+      "103": {
+        "label": "Instrumentos Musicais",
+        "page": 188,
+        "die": 20,
+        "entries": [
+          {
+            "min": 1,
+            "max": 1,
+            "name": "Carrilhão da Interrupção",
+            "xp": "2.000"
+          },
+          {
+            "min": 2,
+            "max": 2,
+            "name": "Carrilhão da Abertura",
+            "xp": "3.500"
+          },
+          {
+            "min": 3,
+            "max": 3,
+            "name": "Carrilhão da Fome",
+            "xp": "—"
+          },
+          {
+            "min": 4,
+            "max": 4,
+            "name": "Tambores Ensurdecedores",
+            "xp": "—"
+          },
+          {
+            "min": 5,
+            "max": 5,
+            "name": "Tambores do Pânico",
+            "xp": "6.500"
+          },
+          {
+            "min": 6,
+            "max": 6,
+            "name": "Harpa de Encantamento",
+            "xp": "5.000"
+          },
+          {
+            "min": 7,
+            "max": 7,
+            "name": "Harpa da Discórdia",
+            "xp": "—"
+          },
+          {
+            "min": 8,
+            "max": 8,
+            "name": "Trombeta da Destruição",
+            "xp": "1.000"
+          },
+          {
+            "min": 9,
+            "max": 9,
+            "name": "Trombeta das Bolhas",
+            "xp": "—"
+          },
+          {
+            "min": 10,
+            "max": 10,
+            "name": "Trombeta da Avalanche",
+            "xp": "1.500"
+          },
+          {
+            "min": 11,
+            "max": 11,
+            "name": "Trombeta das Névoas",
+            "xp": "400"
+          },
+          {
+            "min": 12,
+            "max": 12,
+            "name": "Trombeta do Bem (ou do Mal)",
+            "xp": "750"
+          },
+          {
+            "min": 13,
+            "max": 13,
+            "name": "Trombeta dos Tritões",
+            "xp": "2.000"
+          },
+          {
+            "min": 14,
+            "max": 14,
+            "name": "Trombeta de Valhala",
+            "xp": "1.000"
+          },
+          {
+            "min": 15,
+            "max": 15,
+            "name": "Lira da Construção",
+            "xp": "5.000"
+          },
+          {
+            "min": 16,
+            "max": 16,
+            "name": "Flautas Assombradas",
+            "xp": "400"
+          },
+          {
+            "min": 17,
+            "max": 17,
+            "name": "Flautas da Dor",
+            "xp": "—"
+          },
+          {
+            "min": 18,
+            "max": 18,
+            "name": "Flautas dos Sons",
+            "xp": "1.000"
+          },
+          {
+            "min": 19,
+            "max": 19,
+            "name": "Flauta do Esgoto",
+            "xp": "2.000"
+          },
+          {
+            "min": 20,
+            "max": 20,
+            "name": "Escolha do Mestre",
+            "xp": "—"
+          }
+        ]
+      },
+      "104": {
+        "label": "Coisas Estranhas",
+        "page": 188,
+        "die": 6,
+        "subtables": [
+          {
+            "id": "A",
+            "min": 1,
+            "max": 3,
+            "die": 20,
+            "entries": [
+              {
+                "min": 1,
+                "max": 1,
+                "name": "Aparelho de Kwalish"
+              },
+              {
+                "min": 2,
+                "max": 3,
+                "name": "Bote Dobrável"
+              },
+              {
+                "min": 4,
+                "max": 4,
+                "name": "Taça do Elemental da Água"
+              },
+              {
+                "min": 5,
+                "max": 5,
+                "name": "Taça da Água da Morte"
+              },
+              {
+                "min": 6,
+                "max": 6,
+                "name": "Incensário do Elemental do Ar"
+              },
+              {
+                "min": 7,
+                "max": 7,
+                "name": "Incensário do Elemental do Ar Hostil"
+              },
+              {
+                "min": 8,
+                "max": 9,
+                "name": "Bola de Cristal"
+              },
+              {
+                "min": 10,
+                "max": 10,
+                "name": "Bola de Cristal Hipnótica"
+              },
+              {
+                "min": 11,
+                "max": 11,
+                "name": "Cubo de Força"
+              },
+              {
+                "min": 12,
+                "max": 13,
+                "name": "Cubo de Resistência ao Gelo"
+              },
+              {
+                "min": 14,
+                "max": 14,
+                "name": "Cubo do Portal"
+              },
+              {
+                "min": 15,
+                "max": 15,
+                "name": "Fortaleza Instantânea de Daern"
+              },
+              {
+                "min": 16,
+                "max": 16,
+                "name": "Baralho da Ilusão"
+              },
+              {
+                "min": 17,
+                "max": 17,
+                "name": "Baralho das Surpresas"
+              },
+              {
+                "min": 18,
+                "max": 18,
+                "name": "Olhos do Encantamento"
+              },
+              {
+                "min": 19,
+                "max": 19,
+                "name": "Olhos da Visão Microscópica"
+              },
+              {
+                "min": 20,
+                "max": 20,
+                "name": "Escolha do Mestre"
+              }
+            ]
+          },
+          {
+            "id": "B",
+            "min": 4,
+            "max": 6,
+            "die": 20,
+            "entries": [
+              {
+                "min": 1,
+                "max": 1,
+                "name": "Olhos da Petrificação"
+              },
+              {
+                "min": 2,
+                "max": 2,
+                "name": "Olhos de Águia"
+              },
+              {
+                "min": 3,
+                "max": 4,
+                "name": "Estatuetas de Poderes Incríveis"
+              },
+              {
+                "min": 5,
+                "max": 5,
+                "name": "Ferraduras de Zéfiro"
+              },
+              {
+                "min": 6,
+                "max": 7,
+                "name": "Ferraduras da Velocidade"
+              },
+              {
+                "min": 8,
+                "max": 8,
+                "name": "Faixas de Ferro de Bilarro"
+              },
+              {
+                "min": 9,
+                "max": 9,
+                "name": "Lentes da Detecção"
+              },
+              {
+                "min": 10,
+                "max": 10,
+                "name": "Moedas de Quaal"
+              },
+              {
+                "min": 11,
+                "max": 12,
+                "name": "Aljava de Ehlona"
+              },
+              {
+                "min": 13,
+                "max": 13,
+                "name": "Tecido da Diminuição"
+              },
+              {
+                "min": 14,
+                "max": 14,
+                "name": "Esfera da Aniquilação"
+              },
+              {
+                "min": 15,
+                "max": 15,
+                "name": "Cavalo de Pedia"
+              },
+              {
+                "min": 16,
+                "max": 16,
+                "name": "Poço dos Vários Mundos"
+              },
+              {
+                "min": 17,
+                "max": 18,
+                "name": "Leque do Vento"
+              },
+              {
+                "min": 19,
+                "max": 19,
+                "name": "Asas Voadoras"
+              },
+              {
+                "min": 20,
+                "max": 20,
+                "name": "Escolha do Mestre"
+              }
+            ]
+          }
+        ]
+      },
+      "105": {
+        "label": "Tipos de Armadura",
+        "page": 189,
+        "die": 20,
+        "entries": [
+          {
+            "min": 1,
+            "max": 1,
+            "name": "Loriga Segmentada"
+          },
+          {
+            "min": 2,
+            "max": 2,
+            "name": "Brigandina"
+          },
+          {
+            "min": 3,
+            "max": 5,
+            "name": "Cota de Malha"
+          },
+          {
+            "min": 6,
+            "max": 6,
+            "name": "Armadura de Batalha"
+          },
+          {
+            "min": 7,
+            "max": 7,
+            "name": "Armadura Completa"
+          },
+          {
+            "min": 8,
+            "max": 8,
+            "name": "Corselete de Couro"
+          },
+          {
+            "min": 9,
+            "max": 12,
+            "name": "Armadura Simples"
+          },
+          {
+            "min": 13,
+            "max": 13,
+            "name": "Loriga"
+          },
+          {
+            "min": 14,
+            "max": 14,
+            "name": "Brunea"
+          },
+          {
+            "min": 15,
+            "max": 17,
+            "name": "Escudo"
+          },
+          {
+            "min": 18,
+            "max": 18,
+            "name": "Cota de Talas"
+          },
+          {
+            "min": 19,
+            "max": 19,
+            "name": "Couro Batido"
+          },
+          {
+            "min": 20,
+            "max": 20,
+            "name": "Especial"
+          }
+        ]
+      },
+      "106": {
+        "label": "Ajuste na Categoria de Armadura",
+        "page": 189,
+        "die": 20,
+        "entries": [
+          {
+            "min": 1,
+            "max": 2,
+            "name": "–1",
+            "xp": "—"
+          },
+          {
+            "min": 3,
+            "max": 10,
+            "name": "+1",
+            "xp": "500"
+          },
+          {
+            "min": 11,
+            "max": 14,
+            "name": "+2",
+            "xp": "1.000"
+          },
+          {
+            "min": 15,
+            "max": 17,
+            "name": "+3",
+            "xp": "1.500"
+          },
+          {
+            "min": 18,
+            "max": 19,
+            "name": "+4",
+            "xp": "2.000"
+          },
+          {
+            "min": 20,
+            "max": 20,
+            "name": "+5",
+            "xp": "3.000"
+          }
+        ]
+      },
+      "107": {
+        "label": "Armaduras Especiais",
+        "page": 189,
+        "die": 20,
+        "entries": [
+          {
+            "min": 1,
+            "max": 2,
+            "name": "Armadura do Comando"
+          },
+          {
+            "min": 3,
+            "max": 4,
+            "name": "Armadura do Disfarce"
+          },
+          {
+            "min": 5,
+            "max": 6,
+            "name": "Armadura de Atração de Projéteis"
+          },
+          {
+            "min": 7,
+            "max": 8,
+            "name": "Armadura da Fúria"
+          },
+          {
+            "min": 9,
+            "max": 10,
+            "name": "Cota de Malha Élfica"
+          },
+          {
+            "min": 11,
+            "max": 12,
+            "name": "Armadura da Eterealidade"
+          },
+          {
+            "min": 13,
+            "max": 14,
+            "name": "Armadura do Pavor"
+          },
+          {
+            "min": 15,
+            "max": 16,
+            "name": "Armadura da Vulnerabilidade"
+          },
+          {
+            "min": 17,
+            "max": 18,
+            "name": "Escudo grande, +1, +4 x projéteis"
+          },
+          {
+            "min": 19,
+            "max": 20,
+            "name": "Escudo -1 de Atração de Projéteis"
+          }
+        ]
+      },
+      "108": {
+        "label": "Tipos de Armas",
+        "page": 189,
+        "die": 6,
+        "subtables": [
+          {
+            "id": "A",
+            "min": 1,
+            "max": 2,
+            "die": 20,
+            "entries": [
+              {
+                "min": 1,
+                "max": 1,
+                "name": "Flechas (4d6)"
+              },
+              {
+                "min": 2,
+                "max": 2,
+                "name": "Flechas (3d6)"
+              },
+              {
+                "min": 3,
+                "max": 3,
+                "name": "Flechas (2d6)"
+              },
+              {
+                "min": 4,
+                "max": 5,
+                "name": "Machadinha"
+              },
+              {
+                "min": 6,
+                "max": 6,
+                "name": "Machado de Batalha"
+              },
+              {
+                "min": 7,
+                "max": 7,
+                "name": "Quadrelos (2d10)"
+              },
+              {
+                "min": 8,
+                "max": 8,
+                "name": "Quadrelos (2d6)"
+              },
+              {
+                "min": 9,
+                "max": 9,
+                "name": "Chumbo de Funda (3d4)"
+              },
+              {
+                "min": 10,
+                "max": 12,
+                "name": "Adaga"
+              },
+              {
+                "min": 13,
+                "max": 13,
+                "name": "Dardos (3d4)"
+              },
+              {
+                "min": 14,
+                "max": 14,
+                "name": "Mangual"
+              },
+              {
+                "min": 15,
+                "max": 15,
+                "name": "Azagaia (1d2)"
+              },
+              {
+                "min": 16,
+                "max": 16,
+                "name": "Faca"
+              },
+              {
+                "min": 17,
+                "max": 17,
+                "name": "Lança de Cavalaria"
+              },
+              {
+                "min": 18,
+                "max": 19,
+                "name": "Maça"
+              },
+              {
+                "min": 20,
+                "max": 20,
+                "name": "Especial"
+              }
+            ]
+          },
+          {
+            "id": "B",
+            "min": 3,
+            "max": 6,
+            "die": 20,
+            "entries": [
+              {
+                "min": 1,
+                "max": 1,
+                "name": "Pique Militar"
+              },
+              {
+                "min": 2,
+                "max": 2,
+                "name": "Maça-Estrela"
+              },
+              {
+                "min": 3,
+                "max": 3,
+                "name": "Arma de Haste"
+              },
+              {
+                "min": 4,
+                "max": 5,
+                "name": "Cimitarra"
+              },
+              {
+                "min": 6,
+                "max": 8,
+                "name": "Lança"
+              },
+              {
+                "min": 9,
+                "max": 17,
+                "name": "Espada"
+              },
+              {
+                "min": 18,
+                "max": 18,
+                "name": "Tridente"
+              },
+              {
+                "min": 19,
+                "max": 19,
+                "name": "Martelo de Batalha"
+              },
+              {
+                "min": 20,
+                "max": 20,
+                "name": "Especial"
+              }
+            ]
+          }
+        ]
+      },
+      "109": {
+        "label": "Ajustes à Jogada de Ataque",
+        "page": 189,
+        "die": 20,
+        "columns": {
+          "espada": [
+            {
+              "min": 1,
+              "max": 2,
+              "name": "–1",
+              "xp": "—"
+            },
+            {
+              "min": 3,
+              "max": 10,
+              "name": "+1",
+              "xp": "400"
+            },
+            {
+              "min": 11,
+              "max": 14,
+              "name": "+2",
+              "xp": "800"
+            },
+            {
+              "min": 15,
+              "max": 17,
+              "name": "+3",
+              "xp": "1.400"
+            },
+            {
+              "min": 18,
+              "max": 19,
+              "name": "+4",
+              "xp": "2.000"
+            },
+            {
+              "min": 20,
+              "max": 20,
+              "name": "+5",
+              "xp": "3.000"
+            }
+          ],
+          "outras": [
+            {
+              "min": 1,
+              "max": 2,
+              "name": "–1",
+              "xp": "—"
+            },
+            {
+              "min": 3,
+              "max": 14,
+              "name": "+1",
+              "xp": "500"
+            },
+            {
+              "min": 15,
+              "max": 19,
+              "name": "+2",
+              "xp": "500"
+            },
+            {
+              "min": 20,
+              "max": 20,
+              "name": "+3",
+              "xp": "1.000"
+            }
+          ]
+        }
+      },
+      "110": {
+        "label": "Armas Especiais",
+        "page": 190,
+        "die": 10,
+        "subtables": [
+          {
+            "id": "A",
+            "min": 1,
+            "max": 3,
+            "die": 20,
+            "entries": [
+              {
+                "min": 1,
+                "max": 1,
+                "name": "Flecha do Direcionamento"
+              },
+              {
+                "min": 2,
+                "max": 2,
+                "name": "Flecha da Morte"
+              },
+              {
+                "min": 3,
+                "max": 3,
+                "name": "Machado +2, de Arremesso"
+              },
+              {
+                "min": 4,
+                "max": 4,
+                "name": "Machado do Retorno"
+              },
+              {
+                "min": 5,
+                "max": 6,
+                "name": "Arco +1"
+              },
+              {
+                "min": 7,
+                "max": 7,
+                "name": "Besta da Precisão +3"
+              },
+              {
+                "min": 8,
+                "max": 8,
+                "name": "Besta da Distância"
+              },
+              {
+                "min": 9,
+                "max": 9,
+                "name": "Besta da Velocidade"
+              },
+              {
+                "min": 10,
+                "max": 11,
+                "name": "Adaga +1, +2 contra Criaturas Diminutas ou Pequenas"
+              },
+              {
+                "min": 12,
+                "max": 13,
+                "name": "Adaga +1, +3 contra Criaturas Grandes ou Maiores"
+              },
+              {
+                "min": 14,
+                "max": 14,
+                "name": "Adaga +2, Dente Longo"
+              },
+              {
+                "min": 15,
+                "max": 15,
+                "name": "Adaga de Arremesso"
+              },
+              {
+                "min": 16,
+                "max": 16,
+                "name": "Adaga do Veneno"
+              },
+              {
+                "min": 17,
+                "max": 17,
+                "name": "Dardo do Alvo"
+              },
+              {
+                "min": 18,
+                "max": 18,
+                "name": "Martelo +3, Arremessador Anão"
+              },
+              {
+                "min": 19,
+                "max": 19,
+                "name": "Martelo do Trovão"
+              },
+              {
+                "min": 20,
+                "max": 20,
+                "name": "Escolha do Mestre"
+              }
+            ]
+          },
+          {
+            "id": "B",
+            "min": 4,
+            "max": 6,
+            "die": 20,
+            "entries": [
+              {
+                "min": 1,
+                "max": 1,
+                "name": "A Lâmina dos Chifres"
+              },
+              {
+                "min": 2,
+                "max": 2,
+                "name": "Azagaia dos Raios"
+              },
+              {
+                "min": 3,
+                "max": 3,
+                "name": "Azagaia da Perfuração"
+              },
+              {
+                "min": 4,
+                "max": 5,
+                "name": "Faca Broquel"
+              },
+              {
+                "min": 6,
+                "max": 7,
+                "name": "Maça da Desintegração"
+              },
+              {
+                "min": 8,
+                "max": 8,
+                "name": "Rede do Aprisionamento"
+              },
+              {
+                "min": 9,
+                "max": 9,
+                "name": "Rede do Aprisionamento Aquático"
+              },
+              {
+                "min": 10,
+                "max": 11,
+                "name": "Bordão Mágico"
+              },
+              {
+                "min": 12,
+                "max": 12,
+                "name": "Cimitarra da Velocidade"
+              },
+              {
+                "min": 13,
+                "max": 14,
+                "name": "Funda do Acerto"
+              },
+              {
+                "min": 15,
+                "max": 15,
+                "name": "Lança Enganadora e Amaldiçoada"
+              },
+              {
+                "min": 16,
+                "max": 16,
+                "name": "Tridente do Comando Píscio"
+              },
+              {
+                "min": 17,
+                "max": 17,
+                "name": "Tridente da Submissão"
+              },
+              {
+                "min": 18,
+                "max": 18,
+                "name": "Tridente do Aviso"
+              },
+              {
+                "min": 19,
+                "max": 19,
+                "name": "Tridente do Alagamento"
+              },
+              {
+                "min": 20,
+                "max": 20,
+                "name": "Escolha do Mestre"
+              }
+            ]
+          },
+          {
+            "id": "C",
+            "min": 7,
+            "max": 9,
+            "die": 20,
+            "entries": [
+              {
+                "min": 1,
+                "max": 1,
+                "name": "Lâmina do Sol"
+              },
+              {
+                "min": 2,
+                "max": 7,
+                "name": "Espada +1, +2 contra Criaturas e Personagens Mágicos"
+              },
+              {
+                "min": 8,
+                "max": 10,
+                "name": "Espada +3 contra Licantropos e Metamorfos"
+              },
+              {
+                "min": 11,
+                "max": 12,
+                "name": "Espada +1, +3 contra Criaturas Regeneradoras"
+              },
+              {
+                "min": 13,
+                "max": 13,
+                "name": "Espada +1, +4 contra Répteis"
+              },
+              {
+                "min": 14,
+                "max": 15,
+                "name": "Espada +1, Amaldiçoada"
+              },
+              {
+                "min": 16,
+                "max": 16,
+                "name": "Espada +1, Língua de Fogo"
+              },
+              {
+                "min": 17,
+                "max": 17,
+                "name": "Espada +1, Lâmina da Sorte"
+              },
+              {
+                "min": 18,
+                "max": 18,
+                "name": "Espada +2, Matadora de Dragões"
+              },
+              {
+                "min": 19,
+                "max": 19,
+                "name": "Espada +2, Matadora de Gigantes"
+              },
+              {
+                "min": 20,
+                "max": 20,
+                "name": "Escolha do Mestre"
+              }
+            ]
+          },
+          {
+            "id": "D",
+            "min": 10,
+            "max": 10,
+            "die": 20,
+            "entries": [
+              {
+                "min": 1,
+                "max": 1,
+                "name": "Espada +2, das Nove Vidas"
+              },
+              {
+                "min": 2,
+                "max": 3,
+                "name": "Espada +3, do Gelo"
+              },
+              {
+                "min": 4,
+                "max": 4,
+                "name": "Espada +4, Defensora"
+              },
+              {
+                "min": 5,
+                "max": 5,
+                "name": "Espada +5, Defensora"
+              },
+              {
+                "min": 6,
+                "max": 6,
+                "name": "Espada Vingadora Sagrada"
+              },
+              {
+                "min": 7,
+                "max": 8,
+                "name": "Espada -2, Amaldiçoada"
+              },
+              {
+                "min": 9,
+                "max": 9,
+                "name": "Espada Dançarina"
+              },
+              {
+                "min": 10,
+                "max": 10,
+                "name": "Espada de Roubar Vidas"
+              },
+              {
+                "min": 11,
+                "max": 11,
+                "name": "Espada Cortante"
+              },
+              {
+                "min": 12,
+                "max": 12,
+                "name": "Espada dos Planos"
+              },
+              {
+                "min": 13,
+                "max": 13,
+                "name": "Espada do Sangramento"
+              },
+              {
+                "min": 14,
+                "max": 16,
+                "name": "Espada da Fúria Amaldiçoada"
+              },
+              {
+                "min": 17,
+                "max": 18,
+                "name": "Espada Curta da Rapidez (+2)"
+              },
+              {
+                "min": 19,
+                "max": 19,
+                "name": "Espada Vorpal"
+              },
+              {
+                "min": 20,
+                "max": 20,
+                "name": "Escolha do Mestre"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "crafting": {
+      "introPage": 118,
+      "tracks": [
+        {
+          "category": "Poções e Óleos",
+          "label": "Poções",
+          "page": 119
+        },
+        {
+          "category": "Pergaminhos",
+          "label": "Pergaminhos",
+          "page": 119
+        },
+        {
+          "category": "*",
+          "label": "Criação de Outros Itens Mágicos",
+          "page": 120
+        }
+      ],
+      "methods": [
+        {
+          "id": "pratico",
+          "label": "Método prático",
+          "description": "Componentes e materiais refletem de modo reconhecível as propriedades do item."
+        },
+        {
+          "id": "fantastico",
+          "label": "Método fantástico",
+          "description": "A criação pode depender de condições, jornadas e componentes definidos pelo Mestre de forma mais mítica."
+        }
+      ]
+    },
+    "name": "Criar Item Mágico AD&D",
+    "description": "Gerador manual/aleatório das Tabelas 88–110 do Livro do Mestre."
+  },
+  "rcWorkshop": {
+    "source": "D&D — Enciclopédia de Regras",
+    "title": "Itens Rules Cyclopedia",
+    "chapter": "Capítulo 16",
+    "main": [
+      {
+        "min": 1,
+        "max": 25,
+        "name": "Potion",
+        "pt": "Poção",
+        "key": "potions"
+      },
+      {
+        "min": 26,
+        "max": 37,
+        "name": "Scroll",
+        "pt": "Pergaminho",
+        "key": "scrolls"
+      },
+      {
+        "min": 38,
+        "max": 46,
+        "name": "Wand, staff, or rod",
+        "pt": "Varinha, Cajado ou Bastão",
+        "key": "wands"
+      },
+      {
+        "min": 47,
+        "max": 52,
+        "name": "Ring",
+        "pt": "Anel",
+        "key": "rings"
+      },
+      {
+        "min": 53,
+        "max": 62,
+        "name": "Miscellaneous magical item",
+        "pt": "Item Mágico Diverso",
+        "key": "misc"
+      },
+      {
+        "min": 63,
+        "max": 72,
+        "name": "Armor or shield",
+        "pt": "Armadura ou Escudo",
+        "key": "armor"
+      },
+      {
+        "min": 73,
+        "max": 83,
+        "name": "Missile weapon or missile",
+        "pt": "Arma de Projétil ou Projétil",
+        "key": "missiles"
+      },
+      {
+        "min": 84,
+        "max": 92,
+        "name": "Sword",
+        "pt": "Espada",
+        "key": "swords"
+      },
+      {
+        "min": 93,
+        "max": 100,
+        "name": "Miscellaneous weapon",
+        "pt": "Arma Diversa",
+        "key": "miscWeapons"
+      }
+    ],
+    "potions": [
+      {
+        "min": 1,
+        "max": 2,
+        "name": "Agility",
+        "pt": "Agilidade"
+      },
+      {
+        "min": 3,
+        "max": 3,
+        "name": "Animal Control",
+        "pt": "Controle de Animal"
+      },
+      {
+        "min": 4,
+        "max": 6,
+        "name": "Antidote",
+        "pt": "Antídoto"
+      },
+      {
+        "min": 7,
+        "max": 8,
+        "name": "Blending",
+        "pt": "Camuflagem"
+      },
+      {
+        "min": 9,
+        "max": 10,
+        "name": "Bug Repellent",
+        "pt": "Repelente de Inseto"
+      },
+      {
+        "min": 11,
+        "max": 12,
+        "name": "Clairaudience",
+        "pt": "Clariaudiência"
+      },
+      {
+        "min": 13,
+        "max": 14,
+        "name": "Clairvoyance",
+        "pt": "Clarividência"
+      },
+      {
+        "min": 15,
+        "max": 16,
+        "name": "Climbing",
+        "pt": "Escalada"
+      },
+      {
+        "min": 17,
+        "max": 18,
+        "name": "Defense",
+        "pt": "Defesa"
+      },
+      {
+        "min": 19,
+        "max": 22,
+        "name": "Delusion",
+        "pt": "Ilusão"
+      },
+      {
+        "min": 23,
+        "max": 24,
+        "name": "Diminution",
+        "pt": "Diminuição"
+      },
+      {
+        "min": 25,
+        "max": 25,
+        "name": "Dragon Control",
+        "pt": "Controle de Dragão"
+      },
+      {
+        "min": 26,
+        "max": 27,
+        "name": "Dreamspeech",
+        "pt": "Fala no Sono"
+      },
+      {
+        "min": 28,
+        "max": 28,
+        "name": "Elasticity",
+        "pt": "Elasticidade"
+      },
+      {
+        "min": 29,
+        "max": 30,
+        "name": "Elemental Form",
+        "pt": "Forma Elemental"
+      },
+      {
+        "min": 31,
+        "max": 32,
+        "name": "ESP",
+        "pt": "PES"
+      },
+      {
+        "min": 33,
+        "max": 33,
+        "name": "Ethereality",
+        "pt": "Eterealidade"
+      },
+      {
+        "min": 34,
+        "max": 36,
+        "name": "Fire Resistance",
+        "pt": "Resistência ao Fogo"
+      },
+      {
+        "min": 37,
+        "max": 39,
+        "name": "Flying",
+        "pt": "Vôo"
+      },
+      {
+        "min": 40,
+        "max": 41,
+        "name": "Fortitude",
+        "pt": "Vigor"
+      },
+      {
+        "min": 42,
+        "max": 42,
+        "name": "Freedom",
+        "pt": "Liberdade"
+      },
+      {
+        "min": 43,
+        "max": 45,
+        "name": "Gaseous Form",
+        "pt": "Forma Gasosa"
+      },
+      {
+        "min": 46,
+        "max": 46,
+        "name": "Giant Control",
+        "pt": "Controle de Gigante"
+      },
+      {
+        "min": 47,
+        "max": 49,
+        "name": "Giant Strength",
+        "pt": "Força de Gigante"
+      },
+      {
+        "min": 50,
+        "max": 51,
+        "name": "Growth",
+        "pt": "Crescimento"
+      },
+      {
+        "min": 52,
+        "max": 57,
+        "name": "Healing",
+        "pt": "Cura"
+      },
+      {
+        "min": 58,
+        "max": 60,
+        "name": "Heroism",
+        "pt": "Heroísmo"
+      },
+      {
+        "min": 61,
+        "max": 61,
+        "name": "Human Control",
+        "pt": "Controle de Humano"
+      },
+      {
+        "min": 62,
+        "max": 64,
+        "name": "Invisibility",
+        "pt": "Invisibilidade"
+      },
+      {
+        "min": 65,
+        "max": 66,
+        "name": "Invulnerability",
+        "pt": "Invulnerabilidade"
+      },
+      {
+        "min": 67,
+        "max": 68,
+        "name": "Levitation",
+        "pt": "Levitação"
+      },
+      {
+        "min": 69,
+        "max": 70,
+        "name": "Longevity",
+        "pt": "Longevidade"
+      },
+      {
+        "min": 71,
+        "max": 71,
+        "name": "Luck",
+        "pt": "Sorte"
+      },
+      {
+        "min": 72,
+        "max": 72,
+        "name": "Merging",
+        "pt": "Fusão"
+      },
+      {
+        "min": 73,
+        "max": 74,
+        "name": "Plant Control",
+        "pt": "Controle de Planta"
+      },
+      {
+        "min": 75,
+        "max": 77,
+        "name": "Poison",
+        "pt": "Veneno"
+      },
+      {
+        "min": 78,
+        "max": 80,
+        "name": "Polymorph Self",
+        "pt": "Transformar-se"
+      },
+      {
+        "min": 81,
+        "max": 82,
+        "name": "Sight",
+        "pt": "Visão"
+      },
+      {
+        "min": 83,
+        "max": 84,
+        "name": "Speech",
+        "pt": "Linguagem"
+      },
+      {
+        "min": 85,
+        "max": 88,
+        "name": "Speed",
+        "pt": "Velocidade"
+      },
+      {
+        "min": 89,
+        "max": 90,
+        "name": "Strength",
+        "pt": "Força"
+      },
+      {
+        "min": 91,
+        "max": 93,
+        "name": "Super-Healing",
+        "pt": "Super-Cura"
+      },
+      {
+        "min": 94,
+        "max": 96,
+        "name": "Swimming",
+        "pt": "Natação"
+      },
+      {
+        "min": 97,
+        "max": 97,
+        "name": "Treasure Finding",
+        "pt": "Encontrar Tesouro"
+      },
+      {
+        "min": 98,
+        "max": 98,
+        "name": "Undead Control",
+        "pt": "Controle de Morto-Vivo"
+      },
+      {
+        "min": 99,
+        "max": 100,
+        "name": "Water Breathing",
+        "pt": "Respirar na Água"
+      }
+    ],
+    "scrolls": [
+      {
+        "min": 1,
+        "max": 3,
+        "name": "Communication",
+        "pt": "Comunicação"
+      },
+      {
+        "min": 4,
+        "max": 5,
+        "name": "Creation",
+        "pt": "Criação"
+      },
+      {
+        "min": 6,
+        "max": 13,
+        "name": "Curse (occurs when read)",
+        "pt": "Amaldiçoado"
+      },
+      {
+        "min": 14,
+        "max": 14,
+        "name": "Delay (S)",
+        "pt": "Atraso"
+      },
+      {
+        "min": 15,
+        "max": 17,
+        "name": "Equipment",
+        "pt": "Equipamento"
+      },
+      {
+        "min": 18,
+        "max": 19,
+        "name": "Illumination",
+        "pt": "Iluminação"
+      },
+      {
+        "min": 20,
+        "max": 21,
+        "name": "Mages (S)",
+        "pt": "Magias (somente lançadores de feitiços)"
+      },
+      {
+        "min": 22,
+        "max": 25,
+        "name": "Map to normal treasure",
+        "pt": "Mapa para tesouro normal"
+      },
+      {
+        "min": 26,
+        "max": 28,
+        "name": "Map to magical treasure",
+        "pt": "Mapa para tesouro mágico"
+      },
+      {
+        "min": 29,
+        "max": 30,
+        "name": "Map to combined treasure",
+        "pt": "Mapa para tesouro combinado"
+      },
+      {
+        "min": 31,
+        "max": 31,
+        "name": "Map to special treasure",
+        "pt": "Mapa para tesouro especial"
+      },
+      {
+        "min": 32,
+        "max": 34,
+        "name": "Mapping",
+        "pt": "Mapeamento"
+      },
+      {
+        "min": 35,
+        "max": 36,
+        "name": "Portals",
+        "pt": "Portais"
+      },
+      {
+        "min": 37,
+        "max": 42,
+        "name": "Protection from Elementals",
+        "pt": "Proteção contra Elementais"
+      },
+      {
+        "min": 43,
+        "max": 50,
+        "name": "Protection from Lycanthropes",
+        "pt": "Proteção contra Licantropos"
+      },
+      {
+        "min": 51,
+        "max": 54,
+        "name": "Protection from Magic",
+        "pt": "Proteção contra Magia"
+      },
+      {
+        "min": 55,
+        "max": 61,
+        "name": "Protection from Undead",
+        "pt": "Proteção contra Mortos-Vivos"
+      },
+      {
+        "min": 62,
+        "max": 63,
+        "name": "Questioning",
+        "pt": "Questionamento"
+      },
+      {
+        "min": 64,
+        "max": 64,
+        "name": "Repetition (S)",
+        "pt": "Repetição"
+      },
+      {
+        "min": 65,
+        "max": 66,
+        "name": "Seeing",
+        "pt": "Visão"
+      },
+      {
+        "min": 67,
+        "max": 68,
+        "name": "Shelter",
+        "pt": "Refúgio"
+      },
+      {
+        "min": 69,
+        "max": 71,
+        "name": "Spell Catching",
+        "pt": "Capturar Feitiço"
+      },
+      {
+        "min": 72,
+        "max": 96,
+        "name": "Spell",
+        "pt": "Feitiços",
+        "spell": true
+      },
+      {
+        "min": 97,
+        "max": 98,
+        "name": "Trapping",
+        "pt": "Armadilha"
+      },
+      {
+        "min": 99,
+        "max": 100,
+        "name": "Truth",
+        "pt": "Verdade"
+      }
+    ],
+    "spellScroll": {
+      "type": [
+        {
+          "min": 1,
+          "max": 70,
+          "name": "Magical",
+          "pt": "Arcano"
+        },
+        {
+          "min": 71,
+          "max": 95,
+          "name": "Clerical",
+          "pt": "Clerical"
+        },
+        {
+          "min": 96,
+          "max": 100,
+          "name": "Druidic",
+          "pt": "Druídico"
+        }
+      ],
+      "count": [
+        {
+          "min": 1,
+          "max": 50,
+          "name": "1",
+          "pt": "1",
+          "value": 1
+        },
+        {
+          "min": 51,
+          "max": 83,
+          "name": "2",
+          "pt": "2",
+          "value": 2
+        },
+        {
+          "min": 84,
+          "max": 100,
+          "name": "3",
+          "pt": "3",
+          "value": 3
+        }
+      ],
+      "clericDruidLevels": [
+        {
+          "min": 1,
+          "max": 34,
+          "name": "1",
+          "pt": "1",
+          "value": 1
+        },
+        {
+          "min": 35,
+          "max": 58,
+          "name": "2",
+          "pt": "2",
+          "value": 2
+        },
+        {
+          "min": 59,
+          "max": 76,
+          "name": "3",
+          "pt": "3",
+          "value": 3
+        },
+        {
+          "min": 77,
+          "max": 88,
+          "name": "4",
+          "pt": "4",
+          "value": 4
+        },
+        {
+          "min": 89,
+          "max": 95,
+          "name": "5",
+          "pt": "5",
+          "value": 5
+        },
+        {
+          "min": 96,
+          "max": 99,
+          "name": "6",
+          "pt": "6",
+          "value": 6
+        },
+        {
+          "min": 100,
+          "max": 100,
+          "name": "7",
+          "pt": "7",
+          "value": 7
+        }
+      ],
+      "magicUserLevels": [
+        {
+          "min": 1,
+          "max": 28,
+          "name": "1",
+          "pt": "1",
+          "value": 1
+        },
+        {
+          "min": 29,
+          "max": 49,
+          "name": "2",
+          "pt": "2",
+          "value": 2
+        },
+        {
+          "min": 50,
+          "max": 64,
+          "name": "3",
+          "pt": "3",
+          "value": 3
+        },
+        {
+          "min": 65,
+          "max": 75,
+          "name": "4",
+          "pt": "4",
+          "value": 4
+        },
+        {
+          "min": 76,
+          "max": 84,
+          "name": "5",
+          "pt": "5",
+          "value": 5
+        },
+        {
+          "min": 85,
+          "max": 91,
+          "name": "6",
+          "pt": "6",
+          "value": 6
+        },
+        {
+          "min": 92,
+          "max": 96,
+          "name": "7",
+          "pt": "7",
+          "value": 7
+        },
+        {
+          "min": 97,
+          "max": 99,
+          "name": "8",
+          "pt": "8",
+          "value": 8
+        },
+        {
+          "min": 100,
+          "max": 100,
+          "name": "9",
+          "pt": "9",
+          "value": 9
+        }
+      ]
+    },
+    "wands": [
+      {
+        "min": 1,
+        "max": 5,
+        "name": "Wand of Cold (M)",
+        "pt": "Varinha de Frio",
+        "kind": "wand"
+      },
+      {
+        "min": 6,
+        "max": 10,
+        "name": "Wand of Enemy Detection (M)",
+        "pt": "Varinha de Detecção de Inimigo",
+        "kind": "wand"
+      },
+      {
+        "min": 11,
+        "max": 14,
+        "name": "Wand of Fear (M)",
+        "pt": "Varinha de Medo",
+        "kind": "wand"
+      },
+      {
+        "min": 15,
+        "max": 19,
+        "name": "Wand of Fireballs (M)",
+        "pt": "Varinha de Bolas de Fogo",
+        "kind": "wand"
+      },
+      {
+        "min": 20,
+        "max": 23,
+        "name": "Wand of Illusion (M)",
+        "pt": "Varinha de Ilusão",
+        "kind": "wand"
+      },
+      {
+        "min": 24,
+        "max": 28,
+        "name": "Wand of Lightning Bolts (M)",
+        "pt": "Varinha de Relâmpagos",
+        "kind": "wand"
+      },
+      {
+        "min": 29,
+        "max": 33,
+        "name": "Wand of Magic Detection (M)",
+        "pt": "Varinha de Detecção de Magia",
+        "kind": "wand"
+      },
+      {
+        "min": 34,
+        "max": 38,
+        "name": "Wand of Metal Detection (M)",
+        "pt": "Varinha de Detecção de Metal",
+        "kind": "wand"
+      },
+      {
+        "min": 39,
+        "max": 42,
+        "name": "Wand of Negation (M)",
+        "pt": "Varinha de Negação",
+        "kind": "wand"
+      },
+      {
+        "min": 43,
+        "max": 47,
+        "name": "Wand of Paralyzation (M)",
+        "pt": "Varinha de Paralisação",
+        "kind": "wand"
+      },
+      {
+        "min": 48,
+        "max": 52,
+        "name": "Wand of Polymorphing (M)",
+        "pt": "Varinha de Transformação",
+        "kind": "wand"
+      },
+      {
+        "min": 53,
+        "max": 56,
+        "name": "Wand of Secret Door Detection (M)",
+        "pt": "Varinha de Detecção de Porta Secreta",
+        "kind": "wand"
+      },
+      {
+        "min": 57,
+        "max": 60,
+        "name": "Wand of Trap Detection (M)",
+        "pt": "Varinha da Detecção de Armadilha",
+        "kind": "wand"
+      },
+      {
+        "min": 61,
+        "max": 61,
+        "name": "Staff of Commanding (S)",
+        "pt": "Cajado de Comando",
+        "kind": "staff"
+      },
+      {
+        "min": 62,
+        "max": 63,
+        "name": "Staff of Dispelling",
+        "pt": "Cajado de Anulação",
+        "kind": "staff"
+      },
+      {
+        "min": 64,
+        "max": 66,
+        "name": "Staff of the Druids (DR)",
+        "pt": "Cajado dos Druidas",
+        "kind": "staff"
+      },
+      {
+        "min": 67,
+        "max": 69,
+        "name": "Staff of an Element (M)",
+        "pt": "Cajado de um Elemento",
+        "kind": "staff"
+      },
+      {
+        "min": 70,
+        "max": 71,
+        "name": "Staff of Harming (C)",
+        "pt": "Cajado de Ferimento",
+        "kind": "staff"
+      },
+      {
+        "min": 72,
+        "max": 78,
+        "name": "Staff of Healing (C)",
+        "pt": "Cajado de Cura",
+        "kind": "staff"
+      },
+      {
+        "min": 79,
+        "max": 79,
+        "name": "Staff of Power (M)",
+        "pt": "Cajado de Poder",
+        "kind": "staff"
+      },
+      {
+        "min": 80,
+        "max": 82,
+        "name": "Snake Staff (C)",
+        "pt": "Cajado Cobra",
+        "kind": "staff"
+      },
+      {
+        "min": 83,
+        "max": 85,
+        "name": "Staff of Striking (S)",
+        "pt": "Cajado de Golpeamento",
+        "kind": "staff"
+      },
+      {
+        "min": 86,
+        "max": 87,
+        "name": "Staff of Withering (C)",
+        "pt": "Cajado de Ressecamento",
+        "kind": "staff"
+      },
+      {
+        "min": 88,
+        "max": 88,
+        "name": "Staff of Wizardry (M)",
+        "pt": "Cajado de Feitiçaria",
+        "kind": "staff"
+      },
+      {
+        "min": 89,
+        "max": 90,
+        "name": "Rod of Cancellation",
+        "pt": "Bastão de Cancelamento",
+        "kind": "rod"
+      },
+      {
+        "min": 91,
+        "max": 91,
+        "name": "Rod of Dominion",
+        "pt": "Bastão de Domínio",
+        "kind": "rod"
+      },
+      {
+        "min": 92,
+        "max": 92,
+        "name": "Rod of Health (C)",
+        "pt": "Bastão de Saúde",
+        "kind": "rod"
+      },
+      {
+        "min": 93,
+        "max": 94,
+        "name": "Rod of Inertia (N)",
+        "pt": "Bastão de Inércia",
+        "kind": "rod"
+      },
+      {
+        "min": 95,
+        "max": 95,
+        "name": "Rod of Parrying",
+        "pt": "Bastão de Bloqueio",
+        "kind": "rod"
+      },
+      {
+        "min": 96,
+        "max": 96,
+        "name": "Rod of Victory",
+        "pt": "Bastão de Vitória",
+        "kind": "rod"
+      },
+      {
+        "min": 97,
+        "max": 99,
+        "name": "Rod of Weaponry",
+        "pt": "Bastão de Armamento",
+        "kind": "rod"
+      },
+      {
+        "min": 100,
+        "max": 100,
+        "name": "Rod of the Wyrm",
+        "pt": "Bastão do Wyrm",
+        "kind": "rod"
+      }
+    ],
+    "rings": [
+      {
+        "min": 1,
+        "max": 2,
+        "name": "Animal Control",
+        "pt": "Controle de Animal"
+      },
+      {
+        "min": 3,
+        "max": 8,
+        "name": "Delusion",
+        "pt": "Ilusão"
+      },
+      {
+        "min": 9,
+        "max": 9,
+        "name": "Djinni Summoning",
+        "pt": "Convocação de Djinni"
+      },
+      {
+        "min": 10,
+        "max": 13,
+        "name": "Ear",
+        "pt": "Ouvido"
+      },
+      {
+        "min": 14,
+        "max": 17,
+        "name": "Elemental Adaptation",
+        "pt": "Adaptação Elemental"
+      },
+      {
+        "min": 18,
+        "max": 23,
+        "name": "Fire Resistance",
+        "pt": "Resistência ao Fogo"
+      },
+      {
+        "min": 24,
+        "max": 26,
+        "name": "Holiness (C, DR)",
+        "pt": "Santidade"
+      },
+      {
+        "min": 27,
+        "max": 27,
+        "name": "Human Control",
+        "pt": "Controle de Humano"
+      },
+      {
+        "min": 28,
+        "max": 32,
+        "name": "Invisibility",
+        "pt": "Invisibilidade"
+      },
+      {
+        "min": 33,
+        "max": 35,
+        "name": "Life Protection",
+        "pt": "Proteção da Vida"
+      },
+      {
+        "min": 36,
+        "max": 38,
+        "name": "Memory (S)",
+        "pt": "Memória"
+      },
+      {
+        "min": 39,
+        "max": 40,
+        "name": "Plant Control",
+        "pt": "Controle de Planta"
+      },
+      {
+        "min": 41,
+        "max": 45,
+        "name": "Protection +1",
+        "pt": "Proteção +1"
+      },
+      {
+        "min": 46,
+        "max": 48,
+        "name": "Protection +2",
+        "pt": "Proteção +2"
+      },
+      {
+        "min": 49,
+        "max": 50,
+        "name": "Protection +3",
+        "pt": "Proteção +3"
+      },
+      {
+        "min": 51,
+        "max": 51,
+        "name": "Protection +4",
+        "pt": "Proteção +4"
+      },
+      {
+        "min": 52,
+        "max": 55,
+        "name": "Quickness",
+        "pt": "Rapidez"
+      },
+      {
+        "min": 56,
+        "max": 56,
+        "name": "Regeneration",
+        "pt": "Regeneração"
+      },
+      {
+        "min": 57,
+        "max": 59,
+        "name": "Remedies",
+        "pt": "Medicamento"
+      },
+      {
+        "min": 60,
+        "max": 61,
+        "name": "Safety",
+        "pt": "Segurança"
+      },
+      {
+        "min": 62,
+        "max": 64,
+        "name": "Seeing",
+        "pt": "Visão"
+      },
+      {
+        "min": 65,
+        "max": 67,
+        "name": "Spell Eating",
+        "pt": "Comer Feitiço"
+      },
+      {
+        "min": 68,
+        "max": 69,
+        "name": "Spell Storing",
+        "pt": "Armazenar Feitiço"
+      },
+      {
+        "min": 70,
+        "max": 71,
+        "name": "Spell Turning",
+        "pt": "Afastar Feitiço"
+      },
+      {
+        "min": 72,
+        "max": 75,
+        "name": "Survival",
+        "pt": "Sobrevivência"
+      },
+      {
+        "min": 76,
+        "max": 77,
+        "name": "Telekinesis",
+        "pt": "Telecinésia"
+      },
+      {
+        "min": 78,
+        "max": 81,
+        "name": "Truth",
+        "pt": "Sinceridade"
+      },
+      {
+        "min": 82,
+        "max": 84,
+        "name": "Truthfulness",
+        "pt": "Verdade"
+      },
+      {
+        "min": 85,
+        "max": 86,
+        "name": "Truthlessness",
+        "pt": "Falsidade"
+      },
+      {
+        "min": 87,
+        "max": 91,
+        "name": "Water Walking",
+        "pt": "Andar na Água"
+      },
+      {
+        "min": 92,
+        "max": 96,
+        "name": "Weakness",
+        "pt": "Fraqueza"
+      },
+      {
+        "min": 97,
+        "max": 98,
+        "name": "Wishes",
+        "pt": "Desejos"
+      },
+      {
+        "min": 99,
+        "max": 100,
+        "name": "X-ray Vision",
+        "pt": "Visão de Raio-X"
+      }
+    ],
+    "misc": [
+      {
+        "min": 1,
+        "max": 2,
+        "name": "Amulet of Protection from Crystal Balls and ESP",
+        "pt": "Amuleto de Proteção contra Bolas de Cristal e PES"
+      },
+      {
+        "min": 3,
+        "max": 4,
+        "name": "Bag of Devouring",
+        "pt": "Bolsa Devoradora"
+      },
+      {
+        "min": 5,
+        "max": 9,
+        "name": "Bag of Holding",
+        "pt": "Bolsa de Carga"
+      },
+      {
+        "min": 10,
+        "max": 12,
+        "name": "Boat, Undersea",
+        "pt": "Barco Submarino"
+      },
+      {
+        "min": 13,
+        "max": 14,
+        "name": "Boots of Levitation",
+        "pt": "Botas de Levitação"
+      },
+      {
+        "min": 15,
+        "max": 17,
+        "name": "Boots of Speed",
+        "pt": "Botas de Velocidade"
+      },
+      {
+        "min": 18,
+        "max": 19,
+        "name": "Boots of Traveling/Leaping",
+        "pt": "Botas de Viajar e Saltar"
+      },
+      {
+        "min": 20,
+        "max": 20,
+        "name": "Bowl of Commanding Water Elementals",
+        "pt": "Taça de Comandar Elementais da Água"
+      },
+      {
+        "min": 21,
+        "max": 21,
+        "name": "Brazier of Commanding Fire Elementals",
+        "pt": "Braseiro de Comandar Elementais do Fogo"
+      },
+      {
+        "min": 22,
+        "max": 23,
+        "name": "Broom of Flying",
+        "pt": "Vassoura de Vôo"
+      },
+      {
+        "min": 24,
+        "max": 24,
+        "name": "Censer of Controlling Air Elementals",
+        "pt": "Incensário de Controlar Elementais do Ar"
+      },
+      {
+        "min": 25,
+        "max": 27,
+        "name": "Chime of Time",
+        "pt": "Carrilhão do Tempo"
+      },
+      {
+        "min": 28,
+        "max": 29,
+        "name": "Crystal Ball (E, M)",
+        "pt": "Bola de Cristal"
+      },
+      {
+        "min": 30,
+        "max": 30,
+        "name": "Crystal Ball with Clairaudience (M)",
+        "pt": "Bola de Cristal com Clariaudiência"
+      },
+      {
+        "min": 31,
+        "max": 31,
+        "name": "Crystal Ball with ESP (M)",
+        "pt": "Bola de Cristal com PES"
+      },
+      {
+        "min": 32,
+        "max": 33,
+        "name": "Displacer Cloak",
+        "pt": "Manto Deslocador"
+      },
+      {
+        "min": 34,
+        "max": 34,
+        "name": "Drums of Panic",
+        "pt": "Tambores de Pânico"
+      },
+      {
+        "min": 35,
+        "max": 35,
+        "name": "Efreeti Bottle",
+        "pt": "Garrafa do Efreeti"
+      },
+      {
+        "min": 36,
+        "max": 38,
+        "name": "Egg of Wonder",
+        "pt": "Ovo da Maravilha"
+      },
+      {
+        "min": 39,
+        "max": 40,
+        "name": "Elven Boots",
+        "pt": "Botas Élficas"
+      },
+      {
+        "min": 41,
+        "max": 42,
+        "name": "Elven Cloak",
+        "pt": "Manto Élfico"
+      },
+      {
+        "min": 43,
+        "max": 43,
+        "name": "Flying Carpet",
+        "pt": "Tapete Voador"
+      },
+      {
+        "min": 44,
+        "max": 45,
+        "name": "Gauntlets of Ogre Power",
+        "pt": "Manoplas de Poder Ogro"
+      },
+      {
+        "min": 46,
+        "max": 47,
+        "name": "Girdle of Giant Strength",
+        "pt": "Cinto de Força de Gigante"
+      },
+      {
+        "min": 48,
+        "max": 49,
+        "name": "Helm of Alignment Changing",
+        "pt": "Elmo de Mudança de Alinhamento"
+      },
+      {
+        "min": 50,
+        "max": 51,
+        "name": "Helm of Reading",
+        "pt": "Elmo de Leitura"
+      },
+      {
+        "min": 52,
+        "max": 52,
+        "name": "Helm of Telepathy",
+        "pt": "Elmo de Telepatia"
+      },
+      {
+        "min": 53,
+        "max": 53,
+        "name": "Helm of Teleportation (M)",
+        "pt": "Elmo de Teletransporte"
+      },
+      {
+        "min": 54,
+        "max": 54,
+        "name": "Horn of Blasting",
+        "pt": "Trombeta da Destruição"
+      },
+      {
+        "min": 55,
+        "max": 56,
+        "name": "Lamp, Hurricane",
+        "pt": "Lampião Furacão"
+      },
+      {
+        "min": 57,
+        "max": 59,
+        "name": "Lamp of Long Burning",
+        "pt": "Lampião de Queima Longa"
+      },
+      {
+        "min": 60,
+        "max": 61,
+        "name": "Medallion of ESP, 30' range",
+        "pt": "Medalhão de PES, alcance de 9m"
+      },
+      {
+        "min": 62,
+        "max": 62,
+        "name": "Medallion of ESP, 90' range",
+        "pt": "Medalhão de PES, alcance de 27m"
+      },
+      {
+        "min": 63,
+        "max": 63,
+        "name": "Mirror of Life Trapping",
+        "pt": "Espelho de Aprisionamento"
+      },
+      {
+        "min": 64,
+        "max": 66,
+        "name": "Muzzle of Training",
+        "pt": "Mordaça de Treinamento"
+      },
+      {
+        "min": 67,
+        "max": 68,
+        "name": "Nail, Finger",
+        "pt": "Prego Dedo"
+      },
+      {
+        "min": 69,
+        "max": 71,
+        "name": "Nail of Pointing",
+        "pt": "Prego de Apontar"
+      },
+      {
+        "min": 72,
+        "max": 76,
+        "name": "Ointment",
+        "pt": "Ungüento"
+      },
+      {
+        "min": 77,
+        "max": 79,
+        "name": "Pouch of Security",
+        "pt": "Algibeira de Segurança"
+      },
+      {
+        "min": 80,
+        "max": 82,
+        "name": "Quill of Copying (S)",
+        "pt": "Pluma de Copiar"
+      },
+      {
+        "min": 83,
+        "max": 86,
+        "name": "Rope of Climbing",
+        "pt": "Corda de Escalada"
+      },
+      {
+        "min": 87,
+        "max": 88,
+        "name": "Scarab of Protection",
+        "pt": "Escaravelho de Proteção"
+      },
+      {
+        "min": 89,
+        "max": 91,
+        "name": "Slate of Identification (S)",
+        "pt": "Ardósia de Identificação"
+      },
+      {
+        "min": 92,
+        "max": 92,
+        "name": "Stone of Controlling Earth Elementals",
+        "pt": "Pedra de Controlar Elementais da Terra"
+      },
+      {
+        "min": 93,
+        "max": 94,
+        "name": "Talisman of Elemental Travel",
+        "pt": "Talismã de Viagem Elemental"
+      },
+      {
+        "min": 95,
+        "max": 97,
+        "name": "Wheel of Floating",
+        "pt": "Roda de Flutuação"
+      },
+      {
+        "min": 98,
+        "max": 98,
+        "name": "Wheel of Fortune",
+        "pt": "Roda da Fortuna"
+      },
+      {
+        "min": 99,
+        "max": 100,
+        "name": "Wheel, Square",
+        "pt": "Roda Quadrada"
+      }
+    ],
+    "armor": {
+      "sizes": [
+        {
+          "min": 1,
+          "max": 68,
+          "name": "Human",
+          "pt": "Humano"
+        },
+        {
+          "min": 69,
+          "max": 81,
+          "name": "Dwarf",
+          "pt": "Anão"
+        },
+        {
+          "min": 82,
+          "max": 91,
+          "name": "Elf",
+          "pt": "Elfo"
+        },
+        {
+          "min": 92,
+          "max": 98,
+          "name": "Halfling",
+          "pt": "Halfling"
+        },
+        {
+          "min": 99,
+          "max": 100,
+          "name": "Giant",
+          "pt": "Gigante"
+        }
+      ],
+      "types": [
+        {
+          "min": 1,
+          "max": 10,
+          "name": "Leather armor",
+          "pt": "Armadura de Couro",
+          "modClass": "bandedLeather"
+        },
+        {
+          "min": 11,
+          "max": 17,
+          "name": "Scale mail",
+          "pt": "Brunea",
+          "modClass": "bandedLeather"
+        },
+        {
+          "min": 18,
+          "max": 30,
+          "name": "Chain mail",
+          "pt": "Cota de Malha",
+          "modClass": "chain"
+        },
+        {
+          "min": 31,
+          "max": 39,
+          "name": "Banded mail",
+          "pt": "Loriga Segmentada",
+          "modClass": "bandedLeather"
+        },
+        {
+          "min": 40,
+          "max": 50,
+          "name": "Plate mail",
+          "pt": "Armadura de Batalha",
+          "modClass": "plateSuit"
+        },
+        {
+          "min": 51,
+          "max": 55,
+          "name": "Suit armor",
+          "pt": "Armadura Completa",
+          "modClass": "plateSuit"
+        },
+        {
+          "min": 56,
+          "max": 75,
+          "name": "Shield",
+          "pt": "Escudo",
+          "modClass": "shield"
+        },
+        {
+          "min": 76,
+          "max": 77,
+          "name": "Scale & shield",
+          "pt": "Brunea e Escudo",
+          "modClass": "bandedLeather",
+          "withShield": true
+        },
+        {
+          "min": 78,
+          "max": 85,
+          "name": "Chain & shield",
+          "pt": "Cota de Malha e Escudo",
+          "modClass": "chain",
+          "withShield": true
+        },
+        {
+          "min": 86,
+          "max": 90,
+          "name": "Banded & shield",
+          "pt": "Loriga Segmentada e Escudo",
+          "modClass": "bandedLeather",
+          "withShield": true
+        },
+        {
+          "min": 91,
+          "max": 100,
+          "name": "Plate & shield",
+          "pt": "Armadura de Batalha e Escudo",
+          "modClass": "plateSuit",
+          "withShield": true
+        }
+      ],
+      "modifiers": {
+        "bandedLeather": [
+          {
+            "min": 1,
+            "max": 70,
+            "name": "+1",
+            "pt": "+1",
+            "value": 1,
+            "chance": 10
+          },
+          {
+            "min": 71,
+            "max": 88,
+            "name": "+2",
+            "pt": "+2",
+            "value": 2,
+            "chance": 15
+          },
+          {
+            "min": 89,
+            "max": 96,
+            "name": "+3",
+            "pt": "+3",
+            "value": 3,
+            "chance": 20
+          },
+          {
+            "min": 97,
+            "max": 99,
+            "name": "+4",
+            "pt": "+4",
+            "value": 4,
+            "chance": 25
+          },
+          {
+            "min": 100,
+            "max": 100,
+            "name": "+5",
+            "pt": "+5",
+            "value": 5,
+            "chance": 30
+          }
+        ],
+        "chain": [
+          {
+            "min": 1,
+            "max": 60,
+            "name": "+1",
+            "pt": "+1",
+            "value": 1,
+            "chance": 10
+          },
+          {
+            "min": 61,
+            "max": 81,
+            "name": "+2",
+            "pt": "+2",
+            "value": 2,
+            "chance": 15
+          },
+          {
+            "min": 82,
+            "max": 92,
+            "name": "+3",
+            "pt": "+3",
+            "value": 3,
+            "chance": 20
+          },
+          {
+            "min": 93,
+            "max": 98,
+            "name": "+4",
+            "pt": "+4",
+            "value": 4,
+            "chance": 25
+          },
+          {
+            "min": 99,
+            "max": 100,
+            "name": "+5",
+            "pt": "+5",
+            "value": 5,
+            "chance": 30
+          }
+        ],
+        "plateSuit": [
+          {
+            "min": 1,
+            "max": 50,
+            "name": "+1",
+            "pt": "+1",
+            "value": 1,
+            "chance": 10
+          },
+          {
+            "min": 51,
+            "max": 74,
+            "name": "+2",
+            "pt": "+2",
+            "value": 2,
+            "chance": 15
+          },
+          {
+            "min": 75,
+            "max": 88,
+            "name": "+3",
+            "pt": "+3",
+            "value": 3,
+            "chance": 20
+          },
+          {
+            "min": 89,
+            "max": 96,
+            "name": "+4",
+            "pt": "+4",
+            "value": 4,
+            "chance": 25
+          },
+          {
+            "min": 97,
+            "max": 100,
+            "name": "+5",
+            "pt": "+5",
+            "value": 5,
+            "chance": 30
+          }
+        ],
+        "shield": [
+          {
+            "min": 1,
+            "max": 40,
+            "name": "+1",
+            "pt": "+1",
+            "value": 1,
+            "chance": 10
+          },
+          {
+            "min": 41,
+            "max": 67,
+            "name": "+2",
+            "pt": "+2",
+            "value": 2,
+            "chance": 15
+          },
+          {
+            "min": 68,
+            "max": 84,
+            "name": "+3",
+            "pt": "+3",
+            "value": 3,
+            "chance": 20
+          },
+          {
+            "min": 85,
+            "max": 94,
+            "name": "+4",
+            "pt": "+4",
+            "value": 4,
+            "chance": 25
+          },
+          {
+            "min": 95,
+            "max": 100,
+            "name": "+5",
+            "pt": "+5",
+            "value": 5,
+            "chance": 30
+          }
+        ]
+      },
+      "powers": [
+        {
+          "min": 1,
+          "max": 7,
+          "name": "Absorption",
+          "pt": "Absorção"
+        },
+        {
+          "min": 8,
+          "max": 17,
+          "name": "Charm",
+          "pt": "Encanto"
+        },
+        {
+          "min": 18,
+          "max": 32,
+          "name": "Cure wounds",
+          "pt": "Curar Ferimentos"
+        },
+        {
+          "min": 33,
+          "max": 42,
+          "name": "Electricity",
+          "pt": "Eletricidade"
+        },
+        {
+          "min": 43,
+          "max": 47,
+          "name": "Energy drain",
+          "pt": "Dreno de Energia"
+        },
+        {
+          "min": 48,
+          "max": 50,
+          "name": "Ethereality",
+          "pt": "Eterealidade"
+        },
+        {
+          "min": 51,
+          "max": 60,
+          "name": "Fly",
+          "pt": "Vôo"
+        },
+        {
+          "min": 61,
+          "max": 66,
+          "name": "Gaseous form",
+          "pt": "Forma Gasosa"
+        },
+        {
+          "min": 67,
+          "max": 75,
+          "name": "Haste",
+          "pt": "Acelerar"
+        },
+        {
+          "min": 76,
+          "max": 85,
+          "name": "Invisibility",
+          "pt": "Invisibilidade"
+        },
+        {
+          "min": 86,
+          "max": 93,
+          "name": "Reflection",
+          "pt": "Reflexão"
+        },
+        {
+          "min": 94,
+          "max": 100,
+          "name": "Remove curse",
+          "pt": "Remover Maldição"
+        }
+      ]
+    },
+    "missiles": {
+      "types": [
+        {
+          "min": 1,
+          "max": 37,
+          "name": "Arrows",
+          "pt": "Flechas",
+          "weaponClass": "A"
+        },
+        {
+          "min": 38,
+          "max": 59,
+          "name": "Quarrels",
+          "pt": "Quadrelos",
+          "weaponClass": "A"
+        },
+        {
+          "min": 60,
+          "max": 70,
+          "name": "Sling stones",
+          "pt": "Pedras de Funda",
+          "weaponClass": "A"
+        },
+        {
+          "min": 71,
+          "max": 72,
+          "name": "Blowgun",
+          "pt": "Zarabatana",
+          "weaponClass": "D"
+        },
+        {
+          "min": 73,
+          "max": 80,
+          "name": "Bow, long",
+          "pt": "Arco Longo",
+          "weaponClass": "D"
+        },
+        {
+          "min": 81,
+          "max": 85,
+          "name": "Bow, short",
+          "pt": "Arco Curto",
+          "weaponClass": "D"
+        },
+        {
+          "min": 86,
+          "max": 87,
+          "name": "Crossbow, heavy",
+          "pt": "Besta Pesada",
+          "weaponClass": "D"
+        },
+        {
+          "min": 88,
+          "max": 92,
+          "name": "Crossbow, light",
+          "pt": "Besta Leve",
+          "weaponClass": "D"
+        },
+        {
+          "min": 93,
+          "max": 100,
+          "name": "Sling",
+          "pt": "Funda",
+          "weaponClass": "D"
+        }
+      ],
+      "classA": [
+        {
+          "min": 1,
+          "max": 40,
+          "name": "+1",
+          "pt": "+1",
+          "value": 1,
+          "count": "2d10",
+          "talentChance": 30
+        },
+        {
+          "min": 41,
+          "max": 67,
+          "name": "+2",
+          "pt": "+2",
+          "value": 2,
+          "count": "2d8",
+          "talentChance": 25
+        },
+        {
+          "min": 68,
+          "max": 84,
+          "name": "+3",
+          "pt": "+3",
+          "value": 3,
+          "count": "2d6",
+          "talentChance": 20
+        },
+        {
+          "min": 85,
+          "max": 94,
+          "name": "+4",
+          "pt": "+4",
+          "value": 4,
+          "count": "2d4",
+          "talentChance": 15
+        },
+        {
+          "min": 95,
+          "max": 100,
+          "name": "+5",
+          "pt": "+5",
+          "value": 5,
+          "count": "1d4+1",
+          "talentChance": 10
+        }
+      ],
+      "classD": [
+        {
+          "min": 1,
+          "max": 70,
+          "name": "+1",
+          "pt": "+1",
+          "value": 1,
+          "addChance": 30
+        },
+        {
+          "min": 71,
+          "max": 88,
+          "name": "+2",
+          "pt": "+2",
+          "value": 2,
+          "addChance": 25
+        },
+        {
+          "min": 89,
+          "max": 96,
+          "name": "+3",
+          "pt": "+3",
+          "value": 3,
+          "addChance": 20
+        },
+        {
+          "min": 97,
+          "max": 99,
+          "name": "+4",
+          "pt": "+4",
+          "value": 4,
+          "addChance": 15
+        },
+        {
+          "min": 100,
+          "max": 100,
+          "name": "+5",
+          "pt": "+5",
+          "value": 5,
+          "addChance": 10
+        }
+      ],
+      "talents": [
+        {
+          "min": 1,
+          "max": 4,
+          "name": "Biting",
+          "pt": "Mordida"
+        },
+        {
+          "min": 5,
+          "max": 9,
+          "name": "Blinking",
+          "pt": "Alternância"
+        },
+        {
+          "min": 10,
+          "max": 14,
+          "name": "Charming",
+          "pt": "Encanto"
+        },
+        {
+          "min": 15,
+          "max": 21,
+          "name": "Climbing",
+          "pt": "Escalada"
+        },
+        {
+          "min": 22,
+          "max": 31,
+          "name": "Curing",
+          "pt": "Cura"
+        },
+        {
+          "min": 32,
+          "max": 34,
+          "name": "Disarming",
+          "pt": "Desarme"
+        },
+        {
+          "min": 35,
+          "max": 38,
+          "name": "Dispelling",
+          "pt": "Anulação"
+        },
+        {
+          "min": 39,
+          "max": 45,
+          "name": "Flying",
+          "pt": "Vôo"
+        },
+        {
+          "min": 46,
+          "max": 52,
+          "name": "Lighting",
+          "pt": "Luz"
+        },
+        {
+          "min": 53,
+          "max": 57,
+          "name": "Penetrating",
+          "pt": "Penetração"
+        },
+        {
+          "min": 58,
+          "max": 61,
+          "name": "Refilling",
+          "pt": "Recarga"
+        },
+        {
+          "min": 62,
+          "max": 67,
+          "name": "Screaming",
+          "pt": "Grito"
+        },
+        {
+          "min": 68,
+          "max": 72,
+          "name": "Seeking",
+          "pt": "Procura"
+        },
+        {
+          "min": 73,
+          "max": 76,
+          "name": "Sinking",
+          "pt": "Afundar"
+        },
+        {
+          "min": 77,
+          "max": 78,
+          "name": "Slaying",
+          "pt": "Matança"
+        },
+        {
+          "min": 79,
+          "max": 85,
+          "name": "Speaking",
+          "pt": "Fala"
+        },
+        {
+          "min": 86,
+          "max": 89,
+          "name": "Stunning",
+          "pt": "Atordoamento"
+        },
+        {
+          "min": 90,
+          "max": 91,
+          "name": "Teleporting",
+          "pt": "Teletransporte"
+        },
+        {
+          "min": 92,
+          "max": 96,
+          "name": "Transporting",
+          "pt": "Transporte"
+        },
+        {
+          "min": 97,
+          "max": 100,
+          "name": "Wounding",
+          "pt": "Lesão"
+        }
+      ],
+      "rangeMultipliers": [
+        {
+          "min": 2,
+          "max": 4,
+          "name": "1 (none)",
+          "pt": "1× (normal)",
+          "value": 1
+        },
+        {
+          "min": 5,
+          "max": 7,
+          "name": "1.5 (50%)",
+          "pt": "1,5× (+50%)",
+          "value": 1.5
+        },
+        {
+          "min": 8,
+          "max": 9,
+          "name": "2 (100%)",
+          "pt": "2× (+100%)",
+          "value": 2
+        }
+      ]
+    },
+    "quickWeapons": {
+      "missiles": [
+        {
+          "min": 1,
+          "max": 6,
+          "name": "Arrows +1 (2d10)",
+          "pt": "Flechas +1 (2d10)"
+        },
+        {
+          "min": 7,
+          "max": 11,
+          "name": "Arrows +2 (2d6)",
+          "pt": "Flechas +2 (2d6)"
+        },
+        {
+          "min": 12,
+          "max": 15,
+          "name": "Arrows +3 (2d4)",
+          "pt": "Flechas +3 (2d4)"
+        },
+        {
+          "min": 16,
+          "max": 18,
+          "name": "Arrow, +1 silver",
+          "pt": "Flecha de Prata +1"
+        },
+        {
+          "min": 19,
+          "max": 20,
+          "name": "Arrow, +2 silver",
+          "pt": "Flecha de Prata +2"
+        },
+        {
+          "min": 21,
+          "max": 21,
+          "name": "Arrow, +3 silver",
+          "pt": "Flecha de Prata +3"
+        },
+        {
+          "min": 22,
+          "max": 25,
+          "name": "Blowgun +1",
+          "pt": "Zarabatana +1"
+        },
+        {
+          "min": 26,
+          "max": 28,
+          "name": "Bola +1",
+          "pt": "Bola +1"
+        },
+        {
+          "min": 29,
+          "max": 33,
+          "name": "Bow, short +1",
+          "pt": "Arco Curto +1"
+        },
+        {
+          "min": 34,
+          "max": 37,
+          "name": "Bow, short +2",
+          "pt": "Arco Curto +2"
+        },
+        {
+          "min": 38,
+          "max": 40,
+          "name": "Bow, short +3",
+          "pt": "Arco Curto +3"
+        },
+        {
+          "min": 41,
+          "max": 45,
+          "name": "Bow, long +1",
+          "pt": "Arco Longo +1"
+        },
+        {
+          "min": 46,
+          "max": 49,
+          "name": "Bow, long +2",
+          "pt": "Arco Longo +2"
+        },
+        {
+          "min": 50,
+          "max": 52,
+          "name": "Bow, long +3",
+          "pt": "Arco Longo +3"
+        },
+        {
+          "min": 53,
+          "max": 57,
+          "name": "Crossbow, light +1",
+          "pt": "Besta Leve +1"
+        },
+        {
+          "min": 58,
+          "max": 61,
+          "name": "Crossbow, light +2",
+          "pt": "Besta Leve +2"
+        },
+        {
+          "min": 62,
+          "max": 64,
+          "name": "Crossbow, light +3",
+          "pt": "Besta Leve +3"
+        },
+        {
+          "min": 65,
+          "max": 69,
+          "name": "Crossbow, heavy +1",
+          "pt": "Besta Pesada +1"
+        },
+        {
+          "min": 70,
+          "max": 73,
+          "name": "Crossbow, heavy +2",
+          "pt": "Besta Pesada +2"
+        },
+        {
+          "min": 74,
+          "max": 76,
+          "name": "Crossbow, heavy +3",
+          "pt": "Besta Pesada +3"
+        },
+        {
+          "min": 77,
+          "max": 82,
+          "name": "Quarrels +1 (2d10)",
+          "pt": "Quadrelos +1 (2d10)"
+        },
+        {
+          "min": 83,
+          "max": 87,
+          "name": "Quarrels +2 (2d6)",
+          "pt": "Quadrelos +2 (2d6)"
+        },
+        {
+          "min": 88,
+          "max": 91,
+          "name": "Quarrels +3 (2d4)",
+          "pt": "Quadrelos +3 (2d4)"
+        },
+        {
+          "min": 92,
+          "max": 94,
+          "name": "Quarrel, +1 silver",
+          "pt": "Quadrelo de Prata +1"
+        },
+        {
+          "min": 95,
+          "max": 96,
+          "name": "Quarrel, +2 silver",
+          "pt": "Quadrelo de Prata +2"
+        },
+        {
+          "min": 97,
+          "max": 97,
+          "name": "Quarrel, +3 silver",
+          "pt": "Quadrelo de Prata +3"
+        },
+        {
+          "min": 98,
+          "max": 100,
+          "name": "Sling +1",
+          "pt": "Funda +1"
+        }
+      ],
+      "swords": [
+        {
+          "min": 1,
+          "max": 10,
+          "name": "Sword, short +1",
+          "pt": "Espada Curta +1"
+        },
+        {
+          "min": 11,
+          "max": 20,
+          "name": "Sword, short +2",
+          "pt": "Espada Curta +2"
+        },
+        {
+          "min": 21,
+          "max": 30,
+          "name": "Sword, short +3",
+          "pt": "Espada Curta +3"
+        },
+        {
+          "min": 31,
+          "max": 34,
+          "name": "Sword, normal +1",
+          "pt": "Espada Normal +1"
+        },
+        {
+          "min": 35,
+          "max": 35,
+          "name": "Sword, normal +1, +3 vs dragonkind",
+          "pt": "Espada Normal +1, +3 contra Dragões"
+        },
+        {
+          "min": 36,
+          "max": 36,
+          "name": "Sword, normal +1, +3 vs giantkind",
+          "pt": "Espada Normal +1, +3 contra Gigantes"
+        },
+        {
+          "min": 37,
+          "max": 37,
+          "name": "Sword, normal +1, +3 vs lycanthropes",
+          "pt": "Espada Normal +1, +3 contra Licantropos"
+        },
+        {
+          "min": 38,
+          "max": 38,
+          "name": "Sword, normal +1, +3 vs regenerating monsters",
+          "pt": "Espada Normal +1, +3 contra Monstros Regeneradores"
+        },
+        {
+          "min": 39,
+          "max": 39,
+          "name": "Sword, normal +1, +3 vs spellcasters",
+          "pt": "Espada Normal +1, +3 contra Conjuradores"
+        },
+        {
+          "min": 40,
+          "max": 40,
+          "name": "Sword, normal +1, +3 vs undead",
+          "pt": "Espada Normal +1, +3 contra Mortos-Vivos"
+        },
+        {
+          "min": 41,
+          "max": 50,
+          "name": "Sword, normal +2",
+          "pt": "Espada Normal +2"
+        },
+        {
+          "min": 51,
+          "max": 60,
+          "name": "Sword, normal +3",
+          "pt": "Espada Normal +3"
+        },
+        {
+          "min": 61,
+          "max": 64,
+          "name": "Sword, bastard +1",
+          "pt": "Espada Bastarda +1"
+        },
+        {
+          "min": 65,
+          "max": 65,
+          "name": "Sword, bastard +1, +3 vs dragonkind",
+          "pt": "Espada Bastarda +1, +3 contra Dragões"
+        },
+        {
+          "min": 66,
+          "max": 66,
+          "name": "Sword, bastard +1, +3 vs giantkind",
+          "pt": "Espada Bastarda +1, +3 contra Gigantes"
+        },
+        {
+          "min": 67,
+          "max": 67,
+          "name": "Sword, bastard +1, +3 vs lycanthropes",
+          "pt": "Espada Bastarda +1, +3 contra Licantropos"
+        },
+        {
+          "min": 68,
+          "max": 68,
+          "name": "Sword, bastard +1, +3 vs regenerating monsters",
+          "pt": "Espada Bastarda +1, +3 contra Monstros Regeneradores"
+        },
+        {
+          "min": 69,
+          "max": 69,
+          "name": "Sword, bastard +1, +3 vs spellcasters",
+          "pt": "Espada Bastarda +1, +3 contra Conjuradores"
+        },
+        {
+          "min": 70,
+          "max": 70,
+          "name": "Sword, bastard +1, +3 vs undead",
+          "pt": "Espada Bastarda +1, +3 contra Mortos-Vivos"
+        },
+        {
+          "min": 71,
+          "max": 75,
+          "name": "Sword, bastard +2",
+          "pt": "Espada Bastarda +2"
+        },
+        {
+          "min": 76,
+          "max": 80,
+          "name": "Sword, bastard +3",
+          "pt": "Espada Bastarda +3"
+        },
+        {
+          "min": 81,
+          "max": 84,
+          "name": "Sword, two-handed +1",
+          "pt": "Espada de Duas Mãos +1"
+        },
+        {
+          "min": 85,
+          "max": 85,
+          "name": "Sword, two-handed +1, +3 vs dragonkind",
+          "pt": "Espada de Duas Mãos +1, +3 contra Dragões"
+        },
+        {
+          "min": 86,
+          "max": 86,
+          "name": "Sword, two-handed +1, +3 vs giantkind",
+          "pt": "Espada de Duas Mãos +1, +3 contra Gigantes"
+        },
+        {
+          "min": 87,
+          "max": 87,
+          "name": "Sword, two-handed +1, +3 vs lycanthropes",
+          "pt": "Espada de Duas Mãos +1, +3 contra Licantropos"
+        },
+        {
+          "min": 88,
+          "max": 88,
+          "name": "Sword, two-handed +1, +3 vs regenerating monsters",
+          "pt": "Espada de Duas Mãos +1, +3 contra Monstros Regeneradores"
+        },
+        {
+          "min": 89,
+          "max": 89,
+          "name": "Sword, two-handed +1, +3 vs spellcasters",
+          "pt": "Espada de Duas Mãos +1, +3 contra Conjuradores"
+        },
+        {
+          "min": 90,
+          "max": 90,
+          "name": "Sword, two-handed +1, +3 vs undead",
+          "pt": "Espada de Duas Mãos +1, +3 contra Mortos-Vivos"
+        },
+        {
+          "min": 91,
+          "max": 95,
+          "name": "Sword, two-handed +2",
+          "pt": "Espada de Duas Mãos +2"
+        },
+        {
+          "min": 96,
+          "max": 100,
+          "name": "Sword, two-handed +3",
+          "pt": "Espada de Duas Mãos +3"
+        }
+      ],
+      "misc": [
+        {
+          "min": 1,
+          "max": 5,
+          "name": "Axe, battle +1",
+          "pt": "Machado de Batalha +1"
+        },
+        {
+          "min": 6,
+          "max": 8,
+          "name": "Axe, battle +2",
+          "pt": "Machado de Batalha +2"
+        },
+        {
+          "min": 9,
+          "max": 10,
+          "name": "Axe, battle +3",
+          "pt": "Machado de Batalha +3"
+        },
+        {
+          "min": 11,
+          "max": 15,
+          "name": "Axe, hand +1",
+          "pt": "Machado de Mão +1"
+        },
+        {
+          "min": 16,
+          "max": 18,
+          "name": "Axe, hand +2",
+          "pt": "Machado de Mão +2"
+        },
+        {
+          "min": 19,
+          "max": 20,
+          "name": "Axe, hand +3",
+          "pt": "Machado de Mão +3"
+        },
+        {
+          "min": 21,
+          "max": 25,
+          "name": "Dagger +1",
+          "pt": "Adaga +1"
+        },
+        {
+          "min": 26,
+          "max": 28,
+          "name": "Dagger +2",
+          "pt": "Adaga +2"
+        },
+        {
+          "min": 29,
+          "max": 30,
+          "name": "Dagger +3",
+          "pt": "Adaga +3"
+        },
+        {
+          "min": 31,
+          "max": 35,
+          "name": "Hammer, throwing +1",
+          "pt": "Martelo de Arremesso +1"
+        },
+        {
+          "min": 36,
+          "max": 38,
+          "name": "Hammer, throwing +2",
+          "pt": "Martelo de Arremesso +2"
+        },
+        {
+          "min": 39,
+          "max": 40,
+          "name": "Hammer, throwing +3",
+          "pt": "Martelo de Arremesso +3"
+        },
+        {
+          "min": 41,
+          "max": 45,
+          "name": "Hammer, war +1",
+          "pt": "Martelo de Guerra +1"
+        },
+        {
+          "min": 46,
+          "max": 48,
+          "name": "Hammer, war +2",
+          "pt": "Martelo de Guerra +2"
+        },
+        {
+          "min": 49,
+          "max": 50,
+          "name": "Hammer, war +3",
+          "pt": "Martelo de Guerra +3"
+        },
+        {
+          "min": 51,
+          "max": 55,
+          "name": "Mace +1",
+          "pt": "Maça +1"
+        },
+        {
+          "min": 56,
+          "max": 58,
+          "name": "Mace +2",
+          "pt": "Maça +2"
+        },
+        {
+          "min": 59,
+          "max": 60,
+          "name": "Mace +3",
+          "pt": "Maça +3"
+        },
+        {
+          "min": 61,
+          "max": 65,
+          "name": "Polearm +1",
+          "pt": "Arma de Haste +1"
+        },
+        {
+          "min": 66,
+          "max": 68,
+          "name": "Polearm +2",
+          "pt": "Arma de Haste +2"
+        },
+        {
+          "min": 69,
+          "max": 70,
+          "name": "Polearm +3",
+          "pt": "Arma de Haste +3"
+        },
+        {
+          "min": 71,
+          "max": 72,
+          "name": "Shield, horned +1",
+          "pt": "Escudo com Chifres +1"
+        },
+        {
+          "min": 73,
+          "max": 75,
+          "name": "Shield, knife +1",
+          "pt": "Escudo-Lâmina +1"
+        },
+        {
+          "min": 76,
+          "max": 78,
+          "name": "Shield, sword +1",
+          "pt": "Escudo-Espada +1"
+        },
+        {
+          "min": 79,
+          "max": 80,
+          "name": "Shield, tusked +1",
+          "pt": "Escudo com Presas +1"
+        },
+        {
+          "min": 81,
+          "max": 85,
+          "name": "Spear +1",
+          "pt": "Lança +1"
+        },
+        {
+          "min": 86,
+          "max": 88,
+          "name": "Spear +2",
+          "pt": "Lança +2"
+        },
+        {
+          "min": 89,
+          "max": 90,
+          "name": "Spear +3",
+          "pt": "Lança +3"
+        },
+        {
+          "min": 91,
+          "max": 95,
+          "name": "Staff +1",
+          "pt": "Bordão +1"
+        },
+        {
+          "min": 96,
+          "max": 98,
+          "name": "Staff +2",
+          "pt": "Bordão +2"
+        },
+        {
+          "min": 99,
+          "max": 100,
+          "name": "Staff +3",
+          "pt": "Bordão +3"
+        }
+      ]
+    },
+    "swords": {
+      "types": [
+        {
+          "min": 1,
+          "max": 65,
+          "name": "Normal",
+          "pt": "Normal",
+          "weaponClass": "C"
+        },
+        {
+          "min": 66,
+          "max": 84,
+          "name": "Short",
+          "pt": "Curta",
+          "weaponClass": "C"
+        },
+        {
+          "min": 85,
+          "max": 92,
+          "name": "Two-handed",
+          "pt": "Duas Mãos",
+          "weaponClass": "D"
+        },
+        {
+          "min": 93,
+          "max": 100,
+          "name": "Bastard",
+          "pt": "Bastarda",
+          "weaponClass": "D"
+        }
+      ],
+      "bonuses": {
+        "C": [
+          {
+            "min": 1,
+            "max": 60,
+            "name": "+1",
+            "pt": "+1",
+            "value": 1,
+            "addChance": 40
+          },
+          {
+            "min": 61,
+            "max": 81,
+            "name": "+2",
+            "pt": "+2",
+            "value": 2,
+            "addChance": 30
+          },
+          {
+            "min": 82,
+            "max": 92,
+            "name": "+3",
+            "pt": "+3",
+            "value": 3,
+            "addChance": 25
+          },
+          {
+            "min": 93,
+            "max": 98,
+            "name": "+4",
+            "pt": "+4",
+            "value": 4,
+            "addChance": 20
+          },
+          {
+            "min": 99,
+            "max": 100,
+            "name": "+5",
+            "pt": "+5",
+            "value": 5,
+            "addChance": 15
+          }
+        ],
+        "D": [
+          {
+            "min": 1,
+            "max": 70,
+            "name": "+1",
+            "pt": "+1",
+            "value": 1,
+            "addChance": 40
+          },
+          {
+            "min": 71,
+            "max": 88,
+            "name": "+2",
+            "pt": "+2",
+            "value": 2,
+            "addChance": 30
+          },
+          {
+            "min": 89,
+            "max": 96,
+            "name": "+3",
+            "pt": "+3",
+            "value": 3,
+            "addChance": 25
+          },
+          {
+            "min": 97,
+            "max": 99,
+            "name": "+4",
+            "pt": "+4",
+            "value": 4,
+            "addChance": 20
+          },
+          {
+            "min": 100,
+            "max": 100,
+            "name": "+5",
+            "pt": "+5",
+            "value": 5,
+            "addChance": 15
+          }
+        ]
+      },
+      "intelligence": [
+        {
+          "min": 1,
+          "max": 79,
+          "name": "Nil",
+          "pt": "Nenhuma",
+          "int": 0,
+          "communication": "Nenhuma",
+          "languages": "Nenhuma",
+          "powers": "Nenhum"
+        },
+        {
+          "min": 80,
+          "max": 85,
+          "name": "7",
+          "pt": "7",
+          "int": 7,
+          "communication": "Empatia",
+          "languages": "Nenhuma",
+          "powers": "1 P"
+        },
+        {
+          "min": 86,
+          "max": 90,
+          "name": "8",
+          "pt": "8",
+          "int": 8,
+          "communication": "Empatia",
+          "languages": "Nenhuma",
+          "powers": "2 P"
+        },
+        {
+          "min": 91,
+          "max": 94,
+          "name": "9",
+          "pt": "9",
+          "int": 9,
+          "communication": "Empatia",
+          "languages": "Nenhuma",
+          "powers": "3 P"
+        },
+        {
+          "min": 95,
+          "max": 97,
+          "name": "10",
+          "pt": "10",
+          "int": 10,
+          "communication": "Fala",
+          "languages": "1d3",
+          "powers": "3 P"
+        },
+        {
+          "min": 98,
+          "max": 99,
+          "name": "11",
+          "pt": "11",
+          "int": 11,
+          "communication": "Fala",
+          "languages": "1d6",
+          "powers": "3 P + RM"
+        },
+        {
+          "min": 100,
+          "max": 100,
+          "name": "12",
+          "pt": "12",
+          "int": 12,
+          "communication": "Fala",
+          "languages": "2d4",
+          "powers": "3 P + RM + 1 E"
+        }
+      ],
+      "primary": [
+        {
+          "min": 1,
+          "max": 10,
+          "name": "Detect evil (good)",
+          "pt": "Detectar Mal (Bem)"
+        },
+        {
+          "min": 11,
+          "max": 15,
+          "name": "Detect gems",
+          "pt": "Detectar Gemas"
+        },
+        {
+          "min": 16,
+          "max": 25,
+          "name": "Detect magic",
+          "pt": "Detectar Magia"
+        },
+        {
+          "min": 26,
+          "max": 35,
+          "name": "Detect metal",
+          "pt": "Detectar Metal"
+        },
+        {
+          "min": 36,
+          "max": 50,
+          "name": "Detect shifting walls and rooms",
+          "pt": "Detectar Paredes e Salas Móveis"
+        },
+        {
+          "min": 51,
+          "max": 65,
+          "name": "Detect sloping passages",
+          "pt": "Detectar Passagens Inclinadas"
+        },
+        {
+          "min": 66,
+          "max": 75,
+          "name": "Find secret doors",
+          "pt": "Encontrar Portas Secretas"
+        },
+        {
+          "min": 76,
+          "max": 85,
+          "name": "Find traps",
+          "pt": "Encontrar Armadilhas"
+        },
+        {
+          "min": 86,
+          "max": 95,
+          "name": "See invisible",
+          "pt": "Ver Invisível"
+        },
+        {
+          "min": 96,
+          "max": 99,
+          "name": "Roll for 1 extraordinary power",
+          "pt": "Rolar 1 Poder Extraordinário",
+          "extra": 1
+        },
+        {
+          "min": 100,
+          "max": 100,
+          "name": "Roll 2 times more this column",
+          "pt": "Rolar 2 Vezes nesta Coluna",
+          "reroll": 2
+        }
+      ],
+      "extraordinary": [
+        {
+          "min": 1,
+          "max": 10,
+          "name": "Clairaudience",
+          "pt": "Clariaudiência"
+        },
+        {
+          "min": 11,
+          "max": 20,
+          "name": "Clairvoyance",
+          "pt": "Clarividência"
+        },
+        {
+          "min": 21,
+          "max": 30,
+          "name": "ESP",
+          "pt": "PES"
+        },
+        {
+          "min": 31,
+          "max": 35,
+          "name": "Extra damage",
+          "pt": "Dano Extra"
+        },
+        {
+          "min": 36,
+          "max": 40,
+          "name": "Flying",
+          "pt": "Vôo"
+        },
+        {
+          "min": 41,
+          "max": 45,
+          "name": "Healing",
+          "pt": "Cura"
+        },
+        {
+          "min": 46,
+          "max": 54,
+          "name": "Illusion",
+          "pt": "Ilusão"
+        },
+        {
+          "min": 55,
+          "max": 59,
+          "name": "Levitation",
+          "pt": "Levitação"
+        },
+        {
+          "min": 60,
+          "max": 69,
+          "name": "Telekinesis",
+          "pt": "Telecinésia"
+        },
+        {
+          "min": 70,
+          "max": 79,
+          "name": "Telepathy",
+          "pt": "Telepatia"
+        },
+        {
+          "min": 80,
+          "max": 88,
+          "name": "Teleportation",
+          "pt": "Teletransporte"
+        },
+        {
+          "min": 89,
+          "max": 97,
+          "name": "X-ray vision",
+          "pt": "Visão de Raio-X"
+        },
+        {
+          "min": 98,
+          "max": 99,
+          "name": "Roll 2 times more this column",
+          "pt": "Rolar 2 Vezes nesta Coluna",
+          "reroll": 2
+        },
+        {
+          "min": 100,
+          "max": 100,
+          "name": "Roll 3 times more this column",
+          "pt": "Rolar 3 Vezes nesta Coluna",
+          "reroll": 3
+        }
+      ]
+    },
+    "additionalModifiers": {
+      "swords": [
+        {
+          "min": 1,
+          "max": 29,
+          "name": "+1 extra vs opponent",
+          "pt": "+1 Extra contra Oponente",
+          "extraBonus": 1
+        },
+        {
+          "min": 30,
+          "max": 50,
+          "name": "+2 extra vs opponent",
+          "pt": "+2 Extra contra Oponente",
+          "extraBonus": 2
+        },
+        {
+          "min": 51,
+          "max": 64,
+          "name": "+3 extra vs opponent",
+          "pt": "+3 Extra contra Oponente",
+          "extraBonus": 3
+        },
+        {
+          "min": 65,
+          "max": 72,
+          "name": "+4 extra vs opponent",
+          "pt": "+4 Extra contra Oponente",
+          "extraBonus": 4
+        },
+        {
+          "min": 73,
+          "max": 75,
+          "name": "+5 extra vs opponent",
+          "pt": "+5 Extra contra Oponente",
+          "extraBonus": 5
+        },
+        {
+          "min": 76,
+          "max": 100,
+          "name": "Talent",
+          "pt": "Talento",
+          "talent": true
+        }
+      ],
+      "misc": [
+        {
+          "min": 1,
+          "max": 33,
+          "name": "+1 extra vs opponent",
+          "pt": "+1 Extra contra Oponente",
+          "extraBonus": 1
+        },
+        {
+          "min": 34,
+          "max": 57,
+          "name": "+2 extra vs opponent",
+          "pt": "+2 Extra contra Oponente",
+          "extraBonus": 2
+        },
+        {
+          "min": 58,
+          "max": 73,
+          "name": "+3 extra vs opponent",
+          "pt": "+3 Extra contra Oponente",
+          "extraBonus": 3
+        },
+        {
+          "min": 74,
+          "max": 82,
+          "name": "+4 extra vs opponent",
+          "pt": "+4 Extra contra Oponente",
+          "extraBonus": 4
+        },
+        {
+          "min": 83,
+          "max": 85,
+          "name": "+5 extra vs opponent",
+          "pt": "+5 Extra contra Oponente",
+          "extraBonus": 5
+        },
+        {
+          "min": 86,
+          "max": 100,
+          "name": "Talent",
+          "pt": "Talento",
+          "talent": true
+        }
+      ],
+      "opponents": [
+        {
+          "min": 1,
+          "max": 6,
+          "name": "Bugs",
+          "pt": "Insetos"
+        },
+        {
+          "min": 7,
+          "max": 9,
+          "name": "Constructs",
+          "pt": "Construtos"
+        },
+        {
+          "min": 10,
+          "max": 15,
+          "name": "Dragonkind",
+          "pt": "Dragões"
+        },
+        {
+          "min": 16,
+          "max": 24,
+          "name": "Enchanted monsters",
+          "pt": "Monstros Encantados"
+        },
+        {
+          "min": 25,
+          "max": 36,
+          "name": "Giantkind",
+          "pt": "Gigantes"
+        },
+        {
+          "min": 37,
+          "max": 48,
+          "name": "Lycanthropes",
+          "pt": "Licantropos"
+        },
+        {
+          "min": 49,
+          "max": 52,
+          "name": "Planar monsters",
+          "pt": "Monstros Planares"
+        },
+        {
+          "min": 53,
+          "max": 58,
+          "name": "Regenerating monsters",
+          "pt": "Monstros Regeneradores"
+        },
+        {
+          "min": 59,
+          "max": 67,
+          "name": "Reptiles and dinosaurs",
+          "pt": "Répteis e Dinossauros"
+        },
+        {
+          "min": 68,
+          "max": 70,
+          "name": "Spell-immune monsters",
+          "pt": "Monstros Imunes a Feitiços"
+        },
+        {
+          "min": 71,
+          "max": 76,
+          "name": "Spellcasters",
+          "pt": "Conjuradores"
+        },
+        {
+          "min": 77,
+          "max": 88,
+          "name": "Undead",
+          "pt": "Mortos-Vivos"
+        },
+        {
+          "min": 89,
+          "max": 94,
+          "name": "Water-breathing monsters",
+          "pt": "Monstros Aquáticos"
+        },
+        {
+          "min": 95,
+          "max": 100,
+          "name": "Weapon-using monsters",
+          "pt": "Monstros que Usam Armas"
+        }
+      ],
+      "talents": [
+        {
+          "min": 1,
+          "max": 5,
+          "name": "Breathing",
+          "pt": "Respiração"
+        },
+        {
+          "min": 6,
+          "max": 12,
+          "name": "Charming",
+          "pt": "Encanto"
+        },
+        {
+          "min": 13,
+          "max": 16,
+          "name": "Deceiving",
+          "pt": "Engano"
+        },
+        {
+          "min": 17,
+          "max": 23,
+          "name": "Defending",
+          "pt": "Defesa"
+        },
+        {
+          "min": 24,
+          "max": 25,
+          "name": "Deflecting",
+          "pt": "Deflexão"
+        },
+        {
+          "min": 26,
+          "max": 27,
+          "name": "Draining",
+          "pt": "Dreno"
+        },
+        {
+          "min": 28,
+          "max": 32,
+          "name": "Extinguishing",
+          "pt": "Extinção"
+        },
+        {
+          "min": 33,
+          "max": 38,
+          "name": "Finding",
+          "pt": "Procura"
+        },
+        {
+          "min": 39,
+          "max": 43,
+          "name": "Flaming",
+          "pt": "Chamas"
+        },
+        {
+          "min": 44,
+          "max": 46,
+          "name": "Flying",
+          "pt": "Vôo"
+        },
+        {
+          "min": 47,
+          "max": 54,
+          "name": "Healing",
+          "pt": "Cura"
+        },
+        {
+          "min": 55,
+          "max": 59,
+          "name": "Hiding",
+          "pt": "Ocultação"
+        },
+        {
+          "min": 60,
+          "max": 65,
+          "name": "Holding",
+          "pt": "Imobilização"
+        },
+        {
+          "min": 66,
+          "max": 73,
+          "name": "Lighting",
+          "pt": "Luz"
+        },
+        {
+          "min": 74,
+          "max": 79,
+          "name": "Silencing",
+          "pt": "Silêncio"
+        },
+        {
+          "min": 80,
+          "max": 81,
+          "name": "Slicing",
+          "pt": "Corte"
+        },
+        {
+          "min": 82,
+          "max": 85,
+          "name": "Slowing",
+          "pt": "Lentidão"
+        },
+        {
+          "min": 86,
+          "max": 89,
+          "name": "Speeding",
+          "pt": "Velocidade"
+        },
+        {
+          "min": 90,
+          "max": 94,
+          "name": "Translating",
+          "pt": "Tradução"
+        },
+        {
+          "min": 95,
+          "max": 99,
+          "name": "Watching",
+          "pt": "Vigilância"
+        },
+        {
+          "min": 100,
+          "max": 100,
+          "name": "Wishing",
+          "pt": "Desejo"
+        }
+      ]
+    },
+    "miscWeapons": {
+      "types": [
+        {
+          "min": 1,
+          "max": 9,
+          "name": "Axe, battle",
+          "pt": "Machado de Batalha",
+          "weaponClass": "C"
+        },
+        {
+          "min": 10,
+          "max": 15,
+          "name": "Axe, hand",
+          "pt": "Machado de Mão",
+          "weaponClass": "B"
+        },
+        {
+          "min": 16,
+          "max": 17,
+          "name": "Axe, hand (returning)",
+          "pt": "Machado de Mão (Retornante)",
+          "weaponClass": "B"
+        },
+        {
+          "min": 18,
+          "max": 20,
+          "name": "Blackjack",
+          "pt": "Cassetete",
+          "weaponClass": "C"
+        },
+        {
+          "min": 21,
+          "max": 22,
+          "name": "Bola",
+          "pt": "Bola",
+          "weaponClass": "B"
+        },
+        {
+          "min": 23,
+          "max": 23,
+          "name": "Bola (returning)",
+          "pt": "Bola (Retornante)",
+          "weaponClass": "B"
+        },
+        {
+          "min": 24,
+          "max": 28,
+          "name": "Club",
+          "pt": "Clava",
+          "weaponClass": "C"
+        },
+        {
+          "min": 29,
+          "max": 40,
+          "name": "Dagger",
+          "pt": "Adaga",
+          "weaponClass": "B"
+        },
+        {
+          "min": 41,
+          "max": 43,
+          "name": "Dagger (returning)",
+          "pt": "Adaga (Retornante)",
+          "weaponClass": "B"
+        },
+        {
+          "min": 44,
+          "max": 53,
+          "name": "Hammer, war",
+          "pt": "Martelo de Guerra",
+          "weaponClass": "C"
+        },
+        {
+          "min": 54,
+          "max": 56,
+          "name": "Hammer, war (returning)",
+          "pt": "Martelo de Guerra (Retornante)",
+          "weaponClass": "C"
+        },
+        {
+          "min": 57,
+          "max": 59,
+          "name": "Javelin",
+          "pt": "Azagaia",
+          "weaponClass": "B"
+        },
+        {
+          "min": 60,
+          "max": 60,
+          "name": "Javelin (returning)",
+          "pt": "Azagaia (Retornante)",
+          "weaponClass": "B"
+        },
+        {
+          "min": 61,
+          "max": 64,
+          "name": "Lance",
+          "pt": "Lança de Cavalaria",
+          "weaponClass": "D"
+        },
+        {
+          "min": 65,
+          "max": 76,
+          "name": "Mace",
+          "pt": "Maça",
+          "weaponClass": "C"
+        },
+        {
+          "min": 77,
+          "max": 78,
+          "name": "Net",
+          "pt": "Rede",
+          "weaponClass": "B"
+        },
+        {
+          "min": 79,
+          "max": 79,
+          "name": "Net (returning)",
+          "pt": "Rede (Retornante)",
+          "weaponClass": "B"
+        },
+        {
+          "min": 80,
+          "max": 84,
+          "name": "Polearm",
+          "pt": "Arma de Haste",
+          "weaponClass": "D"
+        },
+        {
+          "min": 85,
+          "max": 94,
+          "name": "Spear",
+          "pt": "Lança",
+          "weaponClass": "B"
+        },
+        {
+          "min": 95,
+          "max": 97,
+          "name": "Spear (returning)",
+          "pt": "Lança (Retornante)",
+          "weaponClass": "B"
+        },
+        {
+          "min": 98,
+          "max": 100,
+          "name": "Whip",
+          "pt": "Chicote",
+          "weaponClass": "C"
+        }
+      ],
+      "bonuses": {
+        "B": [
+          {
+            "min": 1,
+            "max": 50,
+            "name": "+1",
+            "pt": "+1",
+            "value": 1,
+            "addChance": 40
+          },
+          {
+            "min": 51,
+            "max": 74,
+            "name": "+2",
+            "pt": "+2",
+            "value": 2,
+            "addChance": 30
+          },
+          {
+            "min": 75,
+            "max": 88,
+            "name": "+3",
+            "pt": "+3",
+            "value": 3,
+            "addChance": 20
+          },
+          {
+            "min": 89,
+            "max": 96,
+            "name": "+4",
+            "pt": "+4",
+            "value": 4,
+            "addChance": 15
+          },
+          {
+            "min": 97,
+            "max": 100,
+            "name": "+5",
+            "pt": "+5",
+            "value": 5,
+            "addChance": 10,
+            "directTalent": true
+          }
+        ],
+        "C": [
+          {
+            "min": 1,
+            "max": 60,
+            "name": "+1",
+            "pt": "+1",
+            "value": 1,
+            "addChance": 40
+          },
+          {
+            "min": 61,
+            "max": 81,
+            "name": "+2",
+            "pt": "+2",
+            "value": 2,
+            "addChance": 30
+          },
+          {
+            "min": 82,
+            "max": 92,
+            "name": "+3",
+            "pt": "+3",
+            "value": 3,
+            "addChance": 20
+          },
+          {
+            "min": 93,
+            "max": 98,
+            "name": "+4",
+            "pt": "+4",
+            "value": 4,
+            "addChance": 15
+          },
+          {
+            "min": 99,
+            "max": 100,
+            "name": "+5",
+            "pt": "+5",
+            "value": 5,
+            "addChance": 10,
+            "directTalent": true
+          }
+        ],
+        "D": [
+          {
+            "min": 1,
+            "max": 70,
+            "name": "+1",
+            "pt": "+1",
+            "value": 1,
+            "addChance": 40
+          },
+          {
+            "min": 71,
+            "max": 88,
+            "name": "+2",
+            "pt": "+2",
+            "value": 2,
+            "addChance": 30
+          },
+          {
+            "min": 89,
+            "max": 96,
+            "name": "+3",
+            "pt": "+3",
+            "value": 3,
+            "addChance": 20
+          },
+          {
+            "min": 97,
+            "max": 99,
+            "name": "+4",
+            "pt": "+4",
+            "value": 4,
+            "addChance": 15
+          },
+          {
+            "min": 100,
+            "max": 100,
+            "name": "+5",
+            "pt": "+5",
+            "value": 5,
+            "addChance": 10,
+            "directTalent": true
+          }
+        ]
+      }
+    }
+  },
+  "navigationMode": {
+    "adnd2e": "Criar Itens AD&D 2e — Tabelas 88–110 do Livro do Mestre",
+    "rulesCyclopedia": "Itens Rules Cyclopedia — Tabela Principal e Subtabelas do Capítulo 16"
+  }
+}

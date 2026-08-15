@@ -1,0 +1,27 @@
+AD&D 2.5e — Itens Mágicos — v3.1
+
+ALTERAÇÃO VISUAL E DE DADOS
+- Nova seção: Efeito original — fonte.
+- Fonte e página aparecem junto do efeito original.
+- Se o original estiver em inglês, surge uma seção separada: Tradução do efeito original.
+- Abaixo das duas permanece: Efeito AD&D 2.5e.
+- Dados físicos continuam fora do campo de efeito.
+- A busca passa a procurar também no texto original e na tradução.
+- Tradução e conversão mecânica são campos distintos.
+
+CATÁLOGO
+- 5420 verbetes totais.
+- 2629 verbetes identificados como fonte em inglês.
+- 2791 verbetes identificados como fonte em português.
+
+IMPORTANTE
+A v3.1 não copia automaticamente o efeito convertido para o campo de tradução.
+Quando uma tradução literal ainda não estiver vinculada, a interface mostra a pendência
+em vez de apresentar uma adaptação mecânica como se fosse tradução do original.
+
+
+TRADUÇÃO LOCAL
+- Itens de fontes em inglês mostram um botão “Traduzir efeito original” quando ainda não possuem
+  tradução gravada.
+- Em navegador desktop compatível, a tradução é executada localmente e salva no navegador.
+- A tradução nunca substitui nem altera o Efeito AD&D 2.5e.

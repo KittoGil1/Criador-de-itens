@@ -1,0 +1,27 @@
+AD&D 2.5e — Compêndio de Itens Mágicos — v3.3
+
+SEÇÃO RENOMEADA
+- “Oficina do Livro do Mestre” agora se chama exatamente “Criar Item Mágico AD&D”.
+
+FUNÇÃO PRINCIPAL
+- “Sortear entre TUDO”: começa na Tabela 88 e resolve automaticamente todas as etapas até um item final.
+- “Criar com minhas escolhas”: respeita tudo o que foi escolhido manualmente e sorteia apenas as etapas deixadas como Aleatório.
+- Cada seletor pode ficar em “🎲 Aleatório”.
+- É possível parar na Categoria, na Tabela/Subtabela ou ir até o Item Final.
+
+TODAS AS TABELAS
+- Tabela 88: categoria geral.
+- Tabelas 89–104: poções, pergaminhos, anéis, bastões, cajados, varinhas e itens genéricos.
+- Tabelas 105–107: armaduras e escudos.
+- Tabelas 108–110: armas mágicas e armas especiais.
+- A Tabela 89 foi corrigida para Subtabelas A (1–2), B (3–4) e C (5–6).
+
+CONSULTA
+- Novo seletor “Tabela” permite abrir diretamente qualquer Tabela 88–110 para consulta.
+- Quando o dado de XP foi incorporado à tabela, ele aparece em coluna separada.
+
+COMPORTAMENTO
+- Escolhas manuais aparecem no caminho como “Escolha”.
+- Rolagens aleatórias mostram o dado e o resultado.
+- “Escolha do Mestre” continua parando o processo e pedindo uma escolha explícita.
+- Armas e armaduras seguem seus fluxos especiais em vez de serem tratadas como um único d20.

@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0d0c0a" />
+  <meta name="description" content="Gerador, tabelas e catálogo de itens mágicos para AD&D 2.5e." />
+  <title>AD&D 2.5e • Compêndio Completo de Itens Mágicos</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./styles.css?v=3.5" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">✦</div>
+        <div>
+          <strong>AD&D 2.5e</strong>
+          <span>Itens Mágicos</span>
+        </div>
+      </div>
+
+      <nav id="desktopNav" class="nav-list" aria-label="Navegação principal">
+        <button class="nav-item active" data-view="generator"><span>🎲</span> Gerador</button>
+        <button class="nav-item" data-view="letters"><span>🔤</span> Tesouros por letra</button>
+        <button class="nav-item nav-source-adnd" data-view="dmg-workshop"><span>📜</span> Criar Itens AD&D 2e</button>
+        <button class="nav-item nav-source-rc" data-view="rc-workshop"><span>📗</span> Itens Rules Cyclopedia</button>
+        <button class="nav-item" data-view="catalog"><span>📚</span> Catálogo</button>
+        <button class="nav-item" data-view="history"><span>🕯️</span> Histórico</button>
+        <button class="nav-item" data-view="sources"><span>🗃️</span> Fontes</button>
+      </nav>
+
+      <div class="sidebar-note">
+        <span class="eyebrow">Modo local</span>
+        <strong>Sem servidor e sem login</strong>
+        <p>Funciona em GitHub Pages e salva o histórico no próprio navegador.</p>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <span class="eyebrow">Procuradoria de itens mágicos</span>
+          <h1 id="pageTitle">Gerador inteligente</h1>
+        </div>
+        <div class="topbar-actions">
+          <span id="catalogCounter" class="counter-pill">v3.5</span>
+          <button id="clearHistoryTop" class="icon-button" title="Limpar histórico" aria-label="Limpar histórico">↺</button>
+        </div>
+      </header>
+
+      <section id="view-generator" class="view active">
+        <div class="hero-grid">
+          <div class="panel generator-panel">
+            <div class="panel-heading">
+              <div>
+                <span class="eyebrow">Sorteio contextual</span>
+                <h2>Encontre algo que faça sentido para o nível</h2>
+              </div>
+              <span class="badge badge-gold">Níveis 1–36</span>
+            </div>
+
+            <div class="field">
+              <label for="levelRange">Nível do personagem <strong id="levelValue">8</strong></label>
+              <input id="levelRange" type="range" min="1" max="36" value="8" />
+              <div class="range-labels"><span>1</span><span>12</span><span>24</span><span>36</span></div>
+            </div>
+
+            <div class="field-grid">
+              <div class="field">
+                <label for="categorySelect">Categoria</label>
+                <select id="categorySelect"></select>
+              </div>
+              <div class="field">
+                <label for="raritySelect">Raridade</label>
+                <select id="raritySelect"></select>
+              </div>
+              <div class="field">
+                <label for="purposeSelect">Função</label>
+                <select id="purposeSelect">
+                  <option value="all">Qualquer função</option>
+                  <option value="combat">Combate</option>
+                  <option value="defense">Defesa</option>
+                  <option value="utility">Utilidade</option>
+                  <option value="magic">Magia</option>
+                  <option value="exploration">Exploração</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="sourceSelect">Fonte</label>
+                <select id="sourceSelect"></select>
+              </div>
+            </div>
+
+            <div class="toggle-row">
+              <label class="toggle">
+                <input id="allowCursed" type="checkbox" />
+                <span></span>
+                Permitir amaldiçoados
+              </label>
+              <label class="toggle">
+                <input id="allowUnique" type="checkbox" />
+                <span></span>
+                Permitir únicos
+              </label>
+              <label class="toggle">
+                <input id="avoidRecent" type="checkbox" checked />
+                <span></span>
+                Evitar repetidos recentes
+              </label>
+            </div>
+
+            <button id="rollSmart" class="primary-button">
+              <span>🎲</span>
+              Sortear item para este nível
+            </button>
+
+            <p class="helper-text">
+              O gerador usa efeitos extraídos do verbete real da fonte e convertidos para AD&D 2.5e/AD&D 2e/Rules Cyclopedia. O painel Efeito mostra somente a regra jogável; Peso, Tipo, Básico, Forjaria e outros dados ficam separados na ficha.
+            </p>
+          </div>
+
+          <div id="smartResult" class="panel result-panel empty-state">
+            <div class="empty-rune">✧</div>
+            <h3>Nenhum item sorteado ainda</h3>
+            <p>Configure o nível e os filtros, depois use o botão de sorteio.</p>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card">
+            <span>Faixa atual</span>
+            <strong id="tierLabel">I — Iniciante</strong>
+            <small id="tierHint">itens simples, consumíveis e utilidade inicial</small>
+          </article>
+          <article class="stat-card">
+            <span>Raridade esperada</span>
+            <strong id="rarityHint">Comum / Incomum</strong>
+            <small>ponderação muda conforme o nível</small>
+          </article>
+          <article class="stat-card">
+            <span>Proteção contra excesso</span>
+            <strong>Ativa</strong>
+            <small>itens muito acima do nível perdem peso no sorteio</small>
+          </article>
+        </div>
+      </section>
+
+      <section id="view-letters" class="view">
+        <div class="split-layout">
+          <div class="panel">
+            <div class="panel-heading">
+              <div>
+                <span class="eyebrow">Rules Cyclopedia • Cap. 16</span>
+                <h2>Tesouro por letra</h2>
+              </div>
+              <span class="badge">A–V</span>
+            </div>
+            <p class="section-copy">
+              A–O representam tesouro de covil; P–V representam tesouro carregado.
+              A chance e a receita clássica são preservadas; o resultado final pode ser calibrado pelo nível do grupo.
+            </p>
+            <div class="letter-level-box"><label for="letterLevel">Nível do grupo</label><input id="letterLevel" type="number" min="1" max="36" value="8" /></div>
+            <div id="letterGrid" class="letter-grid"></div>
+          </div>
+
+          <div class="panel sticky-panel">
+            <div class="panel-heading">
+              <div>
+                <span class="eyebrow">Gerador da letra</span>
+                <h2 id="letterTitle">Selecione uma letra</h2>
+              </div>
+              <span id="letterTypeBadge" class="badge badge-muted">—</span>
+            </div>
+            <div id="letterDetails" class="letter-details empty-state compact">
+              <p>Escolha uma letra à esquerda para ver a chance e a receita de itens mágicos.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="view-classic" class="view">
+        <div class="panel">
+          <div class="panel-heading">
+            <div>
+              <span class="eyebrow">AD&D 2E • Livro do Mestre • p. 183</span>
+              <h2>Tabela 88 — Itens Mágicos</h2>
+            </div>
+            <button id="rollTable88" class="secondary-button">🎲 Rolar 1d100</button>
+          </div>
+          <p class="section-copy">
+            O peso percentual da Tabela 88 é preservado. No modo expandido, depois de definir a
+            família clássica, o sistema escolhe um item adaptado do catálogo inteiro que pertença àquela família.
+          </p>
+          <div id="table88Result" class="roll-strip">Role a tabela para ver o caminho do sorteio.</div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead><tr><th>1d100</th><th>Categoria clássica</th><th>Tabela de origem</th></tr></thead>
+              <tbody id="table88Body"></tbody>
+            </table>
+          </div>
+        </div>
+        <div class="panel" style="margin-top:18px">
+          <div class="panel-heading">
+            <div><span class="eyebrow">D&D • Enciclopédia de Regras • p. 249</span><h2>Tabela Principal de Itens Mágicos</h2></div>
+            <button id="rollRCMain" class="secondary-button">🎲 Rolar 1d100</button>
+          </div>
+          <p class="section-copy">A tabela principal da Enciclopédia permanece disponível como segundo motor clássico. O tipo sorteado chama uma entrada equivalente do catálogo AD&D 2.5e.</p>
+          <div id="rcMainResult" class="roll-strip">Role a tabela para ver o tipo e o item.</div>
+          <div class="table-wrap"><table class="data-table"><thead><tr><th>1d100</th><th>Tipo de item mágico</th></tr></thead><tbody id="rcMainBody"></tbody></table></div>
+        </div>
+      </section>
+
+
+      <section id="view-dmg-workshop" class="view">
+        <div class="dmg-workshop-hero">
+          <div>
+            <span class="eyebrow">AD&D 2E • Livro do Mestre • pp. 183–190</span>
+            <h2>Gerador de Itens AD&D 2e</h2>
+            <p>Este ambiente substitui a antiga página “Tabela 88”. Ele usa as Tabelas 88–110 do Livro do Mestre como um criador funcional: escolha a tabela/família, trave qualquer resultado manualmente ou deixe cada etapa em 🎲 Aleatório.</p>
+          </div>
+          <span class="badge badge-gold">Tabelas 88–110</span>
+        </div>
+
+        <div class="dmg-workshop-grid">
+          <div class="panel dmg-control-panel">
+            <div class="panel-heading">
+              <div>
+                <span class="eyebrow">AD&D 2E • Tabelas 88–110</span>
+                <h2>Escolha a tabela e monte o item</h2>
+              </div>
+              <span class="badge">Manual + Aleatório</span>
+            </div>
+
+            <div class="dmg-mode-callout">
+              <strong>Como funciona</strong>
+              <p>Cada seletor possui a opção <b>🎲 Aleatório</b>. Se você escolher algo manualmente, somente aquela etapa fica travada; o restante continua sendo sorteado pelas tabelas originais.</p>
+            </div>
+
+            <div class="field-grid">
+              <div class="field">
+                <label for="dmgCategoryChoice">1. Tabela / família do Livro do Mestre</label>
+                <select id="dmgCategoryChoice"></select>
+              </div>
+              <div class="field">
+                <label for="dmgStopAt">2. Até onde resolver</label>
+                <select id="dmgStopAt">
+                  <option value="category">Somente a categoria</option>
+                  <option value="subtable">Até a tabela / subtabela</option>
+                  <option value="item" selected>Até o item mágico final</option>
+                </select>
+              </div>
+            </div>
+
+            <div id="dmgManualControls" class="dmg-manual-controls"></div>
+
+            <div class="dmg-action-stack">
+              <button id="dmgRandomAll" class="primary-button dmg-random-all">
+                <span>🎲</span>
+                Sortear entre TUDO
+                <small>Tabela 88 → seguir automaticamente até o item final</small>
+              </button>
+              <div class="dmg-secondary-actions">
+                <button id="dmgGenerate" class="secondary-button dmg-create-choice">⚒️ Criar com minhas escolhas</button>
+                <button id="dmgReset" class="secondary-button">↺ Limpar escolhas</button>
+              </div>
+            </div>
+
+            <p class="helper-text">
+              Exemplo: escolha <b>Anéis</b>, deixe <b>Subtabela</b> em Aleatório e escolha manualmente um resultado — ou deixe tudo em Aleatório e apenas limite a categoria.
+            </p>
+          </div>
+
+          <div class="panel dmg-route-panel">
+            <div class="panel-heading">
+              <div>
+                <span class="eyebrow">Caminho da criação</span>
+                <h2>Resultado passo a passo</h2>
+              </div>
+            </div>
+            <div id="dmgRoute" class="dmg-route">
+              <div class="dmg-empty-route">Escolha uma categoria, deixe etapas em Aleatório ou use <strong>Sortear entre TUDO</strong>.</div>
+            </div>
+            <div id="dmgFinalResult"></div>
+          </div>
+        </div>
+
+        <div class="panel dmg-table-panel">
+          <div class="panel-heading dmg-preview-heading">
+            <div>
+              <span class="eyebrow">Consultar qualquer tabela</span>
+              <h2 id="dmgPreviewTitle">Tabela 88 — Itens Mágicos</h2>
+            </div>
+            <div class="dmg-preview-tools">
+              <label for="dmgPreviewSelect">Tabela</label>
+              <select id="dmgPreviewSelect"></select>
+              <span id="dmgPreviewPage" class="badge">p. 183</span>
+            </div>
+          </div>
+          <div id="dmgTablePreview" class="dmg-table-preview"></div>
+        </div>
+
+        <div id="dmgCraftingPanel" class="panel dmg-crafting-panel hidden" hidden>
+          <div class="panel-heading">
+            <div>
+              <span class="eyebrow">Capítulo 10 • criação mágica</span>
+              <h2>Preparar a criação deste resultado</h2>
+            </div>
+            <span id="dmgCraftingPage" class="badge badge-gold">Livro do Mestre</span>
+          </div>
+          <div class="dmg-crafting-grid">
+            <div>
+              <span class="mini-label">Linha de criação</span>
+              <strong id="dmgCraftingTrack">—</strong>
+              <p id="dmgCraftingTrackText" class="section-copy"></p>
+            </div>
+            <div class="field">
+              <label for="dmgCraftingMethod">Abordagem da criação</label>
+              <select id="dmgCraftingMethod">
+                <option value="pratico">Método prático</option>
+                <option value="fantastico">Método fantástico</option>
+              </select>
+            </div>
+          </div>
+          <div id="dmgCraftingMethodInfo" class="roll-strip"></div>
+          <label class="field dmg-notes-field">
+            <span>Pesquisa, ingredientes, condições e observações da campanha</span>
+            <textarea id="dmgCraftingNotes" rows="5" placeholder="Ex.: componente raro, criatura a caçar, local de encantamento, pesquisador, condição especial..."></textarea>
+          </label>
+          <p class="helper-text">Este bloco organiza a criação sem inventar custos ou requisitos que o Livro do Mestre deixa sob interpretação do Mestre.</p>
+        </div>
+      </section>
+
+
+      <section id="view-rc-workshop" class="view">
+        <div class="rc-workshop-hero">
+          <div>
+            <span class="eyebrow">Rules Cyclopedia • Capítulo 16 • Criador separado</span>
+            <h2>Itens Rules Cyclopedia</h2>
+            <p>Este é o segundo criador lateral. Ele usa exclusivamente as tabelas do Capítulo 16 da Rules Cyclopedia: escolha uma subtabela, selecione resultados manualmente ou deixe cada etapa em <strong>🎲 Aleatório</strong>.</p>
+          </div>
+          <span class="badge badge-gold">Tabela Principal + Subtabelas 1–9</span>
+        </div>
+
+        <div class="rc-workshop-grid">
+          <div class="panel rc-control-panel">
+            <div class="panel-heading">
+              <div>
+                <span class="eyebrow">Criador Rules Cyclopedia</span>
+                <h2>Controle o que será rolado</h2>
+              </div>
+              <span class="badge">Manual + Aleatório</span>
+            </div>
+
+            <div class="rc-mode-callout">
+              <strong>Qualquer etapa pode ser travada</strong>
+              <p>Escolha um resultado específico ou mantenha <b>🎲 Aleatório</b>. O sistema só rola aquilo que você não escolheu.</p>
+            </div>
+
+            <div class="field-grid">
+              <div class="field">
+                <label for="rcCategoryChoice">1. Tabela / família Rules Cyclopedia</label>
+                <select id="rcCategoryChoice"></select>
+              </div>
+              <div class="field">
+                <label for="rcWeaponMode">2. Modo para armas</label>
+                <select id="rcWeaponMode">
+                  <option value="detailed">Subtabelas detalhadas 7–9</option>
+                  <option value="quick">Tabela rápida de geração de armas</option>
+                </select>
+              </div>
+            </div>
+
+            <div id="rcDetailControls" class="rc-detail-controls"></div>
+
+            <div class="rc-action-stack">
+              <button id="rcRandomAll" class="primary-button rc-random-all">
+                <span>🎲</span>
+                Sortear entre TUDO
+                <small>Tabela Principal → subtabela → propriedades → item final</small>
+              </button>
+              <div class="rc-secondary-actions">
+                <button id="rcGenerate" class="secondary-button rc-create-choice">🜁 Criar com minhas escolhas</button>
+                <button id="rcReset" class="secondary-button">↺ Limpar escolhas</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel rc-route-panel">
+            <div class="panel-heading">
+              <div>
+                <span class="eyebrow">Caminho da criação</span>
+                <h2>Resultado passo a passo</h2>
+              </div>
+            </div>
+            <div id="rcRoute" class="rc-route">
+              <div class="rc-empty-route">Escolha uma categoria ou use <strong>Sortear entre TUDO</strong>.</div>
+            </div>
+            <div id="rcFinalResult"></div>
+          </div>
+        </div>
+
+        <div class="panel rc-table-panel">
+          <div class="panel-heading rc-preview-heading">
+            <div>
+              <span class="eyebrow">Consulta do Capítulo 16</span>
+              <h2 id="rcPreviewTitle">Tabela Principal de Itens Mágicos</h2>
+            </div>
+            <div class="rc-preview-tools">
+              <label for="rcPreviewSelect">Tabela</label>
+              <select id="rcPreviewSelect"></select>
+            </div>
+          </div>
+          <div id="rcTablePreview" class="rc-table-preview"></div>
+        </div>
+      </section>
+
+      <section id="view-catalog" class="view">
+        <div class="panel">
+          <div class="catalog-toolbar">
+            <div>
+              <span class="eyebrow">Banco mestre</span>
+              <h2>Catálogo completo</h2>
+            </div>
+            <div class="toolbar-actions">
+              <input id="catalogSearch" class="search-input" type="search" placeholder="Buscar nome, efeito, fonte..." />
+              <select id="catalogRarity"><option value="all">Todas as raridades</option></select>
+              <select id="catalogCategory"><option value="all">Todas as categorias</option></select>
+              <select id="catalogStatus"><option value="all">Todas as entradas</option><option value="smart">Liberadas no sorteio</option><option value="reference">Referências indexadas</option></select>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table class="data-table catalog-table">
+              <thead>
+                <tr>
+                  <th data-sort="name">Nome traduzido ↕</th>
+                  <th data-sort="original">Nome original ↕</th>
+                  <th data-sort="rarity">Rar. ↕</th>
+                  <th data-sort="category">Tipo ↕</th>
+                  <th data-sort="minLevel">Nível ↕</th>
+                  <th data-sort="source">Fonte ↕</th>
+                  <th data-sort="value">Valor ↕</th>
+                </tr>
+              </thead>
+              <tbody id="catalogBody"></tbody>
+            </table>
+          </div>
+          <div id="catalogEmpty" class="empty-inline hidden">Nenhum item atende aos filtros atuais.</div>
+          <div class="catalog-pager"><button id="catalogPrev" class="secondary-button">← Anterior</button><span id="catalogPage">1 / 1</span><button id="catalogNext" class="secondary-button">Próxima →</button></div>
+        </div>
+      </section>
+
+      <section id="view-history" class="view">
+        <div class="panel">
+          <div class="panel-heading">
+            <div>
+              <span class="eyebrow">Sessão atual</span>
+              <h2>Histórico de sorteios</h2>
+            </div>
+            <button id="clearHistory" class="secondary-button danger">Limpar</button>
+          </div>
+          <div id="historyList" class="history-list"></div>
+        </div>
+      </section>
+
+      <section id="view-sources" class="view">
+        <div class="panel">
+          <div class="panel-heading">
+            <div>
+              <span class="eyebrow">Corpus do projeto</span>
+              <h2>Livros e estado da conversão</h2>
+            </div>
+            <span class="badge badge-gold">14 fontes</span>
+          </div>
+          <p class="section-copy">
+            As 14 fontes estão integradas no mesmo banco. Cada entrada guarda fonte, página, nome original,
+            faixa de nível, raridade, conversão e estado editorial. Referências indexadas permanecem pesquisáveis,
+            mas ficam fora do sorteio inteligente até possuírem mecânica suficientemente legível.
+          </p>
+          <div id="sourceCards" class="source-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <nav id="mobileNav" class="mobile-nav" aria-label="Navegação móvel">
+      <button class="active" data-view="generator"><span>🎲</span><small>Gerar</small></button>
+      <button data-view="letters"><span>🔤</span><small>Letras</small></button>
+      <button data-view="dmg-workshop"><span>📜</span><small>AD&D</small></button>
+      <button data-view="rc-workshop"><span>📗</span><small>Rules</small></button>
+      <button data-view="catalog"><span>📚</span><small>Itens</small></button>
+      <button data-view="history"><span>🕯️</span><small>Hist.</small></button>
+      <button data-view="sources"><span>🗃️</span><small>Fontes</small></button>
+    </nav>
+  </div>
+
+  <dialog id="itemDialog" class="item-dialog">
+    <button id="closeDialog" class="dialog-close" aria-label="Fechar">×</button>
+    <div id="dialogContent"></div>
+  </dialog>
+
+  <script src="./data.js?v=3.5"></script>
+  <script src="./app.js?v=3.5"></script>
+</body>
+</html>

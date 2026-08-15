@@ -1,0 +1,24 @@
+Versão: 1.2-seguro
+Entradas totais preservadas no catálogo: 5868
+Entradas revisadas elegíveis no sorteio inteligente: 41
+
+REGRA DE SEGURANÇA:
+- O sorteador usa somente verbetes Adaptado e revisado / Adaptado de exemplo.
+- Entradas automáticas permanecem pesquisáveis, mas ficam bloqueadas até revisão.
+- O campo Efeito mostra apenas a mecânica do item; Peso/Tipo/Básico/Forjaria ficam separados.
+
+POR FONTE:
+- AD&D 2E — Livro do Mestre: 404 catalogadas | 4 revisadas no sorteio | {'Adaptado e revisado': 4, 'Nativo AD&D 2.5e': 400}
+- D&D — Enciclopédia de Regras: 227 catalogadas | 5 revisadas no sorteio | {'Adaptado e revisado': 5, 'Nativo AD&D 2.5e': 222}
+- Magic Item Compendium: 656 catalogadas | 5 revisadas no sorteio | {'Adaptado e revisado': 5, 'Normalização automática': 651}
+- Pathfinder — Ultimate Equipment: 1038 catalogadas | 0 revisadas no sorteio | {'Normalização automática': 1038}
+- D&D 3.5 — Book of Exalted Deeds: 113 catalogadas | 0 revisadas no sorteio | {'Normalização automática': 113}
+- D&D 3.0 — Book of Vile Darkness: 60 catalogadas | 0 revisadas no sorteio | {'Normalização automática': 60}
+- 13th Age — Book of Loot: 159 catalogadas | 3 revisadas no sorteio | {'Adaptado e revisado': 3, 'Normalização automática': 156}
+- The Griffon's Saddlebag — Book One: 415 catalogadas | 6 revisadas no sorteio | {'Adaptado e revisado': 6, 'Normalização automática': 329, 'Referência indexada': 80}
+- Wondrous Items — Magic Mirrors: 27 catalogadas | 3 revisadas no sorteio | {'Adaptado e revisado': 3, 'Normalização automática': 24}
+- SAGA — Arsenal de Itens Mágicos: 1147 catalogadas | 7 revisadas no sorteio | {'Adaptado e revisado': 7, 'Revisão necessária — extração multicoluna': 1140}
+- SAGA — Grimório Básico: 506 catalogadas | 0 revisadas no sorteio | {'Normalização automática': 506}
+- SAGA — Grimório Avançado: 376 catalogadas | 0 revisadas no sorteio | {'Normalização automática': 376}
+- Daemon — Guia de Itens Mágicos: 732 catalogadas | 0 revisadas no sorteio | {'Normalização automática (OCR)': 3, 'Referência indexada': 729}
+- Daemon — Gerador de Itens Mágicos: 8 catalogadas | 8 revisadas no sorteio | {'Adaptado de exemplo': 8}

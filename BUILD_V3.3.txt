@@ -1,0 +1,5 @@
+Versão: v3.3
+Node syntax: OK
+Cobertura Tabelas 88–110: OK
+ZIP: OK
+SHA256: 8f90f983c423fb61c512a21d401cebdfc9366b6bc6f4ec53c56cfab14f545062

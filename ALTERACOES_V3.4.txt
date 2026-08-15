@@ -1,0 +1,42 @@
+AD&D 2.5e — Compêndio de Itens Mágicos — v3.4
+
+NOVA SEÇÃO: ITENS RULES CYCLOPEDIA
+
+- Nova entrada na navegação: “Itens Rules Cyclopedia”.
+- Baseada na Tabela Principal e nas Subtabelas 1–9 do Capítulo 16.
+- Botão “Sortear entre TUDO” percorre todo o processo automaticamente.
+- Botão “Criar com minhas escolhas” respeita as etapas escolhidas e rola apenas o que ficou em Aleatório.
+
+TABELA PRINCIPAL
+01–25 Poção
+26–37 Pergaminho
+38–46 Varinha, Cajado ou Bastão
+47–52 Anel
+53–62 Item Mágico Diverso
+63–72 Armadura ou Escudo
+73–83 Arma de Projétil ou Projétil
+84–92 Espada
+93–00 Arma Diversa
+
+SUBTABELAS
+- Poções: 1d100 completo.
+- Pergaminhos: 1d100 completo e geração de pergaminho de feitiço.
+- Varinhas/Cajados/Bastões: 1d100 e cargas.
+- Anéis: 1d100 completo.
+- Itens Diversos: 1d100 completo.
+- Armaduras/Escudos: tamanho, tipo, modificador de CA e poderes especiais.
+- Projéteis: classe A/D, bônus, quantidade, alcance por 1d4+bônus e talentos.
+- Espadas: classe C/D, bônus, modificadores adicionais, oponentes, talentos e inteligência.
+- Armas Diversas: classes B/C/D, bônus, modificadores adicionais, oponentes e talentos.
+- Tabela Rápida de Geração de Armas também disponível.
+
+EFEITOS
+- O gerador procura somente verbetes da fonte “D&D — Enciclopédia de Regras”.
+- Quando existe correspondência segura, o Efeito AD&D 2.5e aparece no próprio resultado.
+- O botão “Ficha completa” abre efeito original, tradução e conversão.
+- Correspondências entre famílias diferentes são evitadas para não mostrar o efeito de outro item.
+
+VALIDAÇÃO
+- 39 blocos de faixa numérica foram testados.
+- Todas as tabelas/subtabelas cobrem integralmente seus resultados previstos, sem buracos.
+- app.js validado com node --check.

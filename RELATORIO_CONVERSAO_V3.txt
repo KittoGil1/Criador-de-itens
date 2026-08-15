@@ -1,0 +1,32 @@
+AD&D 2.5e — COMPÊNDIO DE ITENS MÁGICOS v3.0
+
+Verbetes com efeito convertido no banco: 5420
+Elegíveis no gerador: 5128
+Efeitos vazios: 0
+Efeitos com metadados Peso/Tipo/Básico/Forjaria: 0
+Placeholders genéricos detectados: 0
+
+COBERTURA POR FONTE:
+- AD&D 2E — Livro do Mestre: 336
+- D&D — Enciclopédia de Regras: 190
+- Magic Item Compendium: 645
+- Pathfinder — Ultimate Equipment: 1177
+- D&D 3.5 — Book of Exalted Deeds: 56
+- D&D 3.0 — Book of Vile Darkness: 61
+- 13th Age — Book of Loot: 306
+- The Griffon's Saddlebag — Book One: 360
+- Wondrous Items — Magic Mirrors: 24
+- SAGA — Arsenal de Itens Mágicos: 877
+- SAGA — Grimório Básico: 549
+- SAGA — Grimório Avançado: 288
+- Daemon — Guia de Itens Mágicos: 540
+- Daemon — Gerador de Itens Mágicos: 11
+
+CONVERSÕES MECÂNICAS:
+- AD&D 2E/Rules Cyclopedia: efeito clássico preservado e nomenclatura de LP/PV normalizada.
+- 3.x/Pathfinder/MIC/Exalted/Vile: CA crescente → CA descendente; Fort/Ref/Will/DC → LPs; CMB/CMD → FOR/DES; bônus de atributo e perícia comprimidos para a escala AD&D.
+- 5e/Griffon: ações modernas, attunement, advantage/disadvantage, DCs e distâncias convertidos.
+- 13th Age: escalation die, recoveries, AC/PD/MD e ações convertidos para rodadas/PV/CA/LPs do AD&D.
+- SAGA: IA/ID/AM/DM/PF/PM e dados d20 reescalados; pergaminhos não cobram PM de conjuração.
+- Daemon: percentuais, WILL/AGI/DEX, PV e bônus de ataque convertidos para d20/LP/atributos do AD&D.
+- O efeito não inclui Peso/Tipo/Básico/Forjaria; estes ficam em sourceData.

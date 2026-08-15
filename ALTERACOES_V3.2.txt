@@ -1,0 +1,36 @@
+AD&D 2.5e — Compêndio de Itens Mágicos — v3.2
+
+NOVA ÁREA: OFICINA DO LIVRO DO MESTRE
+
+1. Fonte exclusiva
+   - O ambiente usa somente AD&D 2E — Livro do Mestre.
+   - Itens de Pathfinder, SAGA, Griffon's Saddlebag, MIC e demais fontes não entram nesta oficina.
+
+2. Geração clássica
+   - Tabela 88 (1d100) para a categoria.
+   - Tabelas 89–104 com seus dados e subtabelas.
+   - Armaduras e Escudos: Tabelas 105, 106 e 107.
+   - Armas: Tabelas 108, 109 e 110.
+
+3. Controle do Mestre
+   - 100% aleatório.
+   - Categoria escolhida manualmente.
+   - Subtabela escolhida manualmente.
+   - Item escolhido manualmente.
+   - Parar na categoria, na tabela/subtabela ou ir ao item final.
+   - Resultado “Escolha do Mestre” abre uma seleção manual.
+
+4. Resultado
+   - Mostra cada lançamento/decisão em sequência.
+   - Exibe a tabela e página de origem.
+   - Tenta vincular o resultado ao verbete correspondente do Livro do Mestre.
+   - Quando há correspondência, permite abrir a ficha completa e o efeito AD&D 2.5e.
+   - Resultados genéricos de armas/armaduras não são forçados a corresponder a itens específicos.
+
+5. Planejamento de criação
+   - Identifica Poções, Pergaminhos ou Outros Itens Mágicos.
+   - Permite método prático ou fantástico.
+   - Campo local para pesquisa, ingredientes e condições de criação.
+
+6. PWA
+   - Cache atualizado para v3.2.

@@ -1,0 +1,38 @@
+AD&D 2.5e — Compêndio de Itens Mágicos — v3.5
+
+CORREÇÃO DE ESTRUTURA DA NAVEGAÇÃO
+
+O menu lateral agora possui exatamente dois criadores clássicos separados:
+
+1. Criar Itens AD&D 2e
+   - substitui a antiga entrada “Tabela 88”;
+   - usa exclusivamente o AD&D 2E — Livro do Mestre;
+   - Tabela 88 é apenas o começo do processo;
+   - o seletor principal mostra explicitamente Tabela 89, 90, 91... e os fluxos 105–107 / 108–110;
+   - cada etapa pode ficar em Aleatório ou ser escolhida manualmente;
+   - “Sortear entre TUDO” começa na Tabela 88 e vai até o item;
+   - “Criar com minhas escolhas” trava somente as escolhas manuais;
+   - consulta direta das Tabelas 88–110 permanece disponível;
+   - o resultado tenta mostrar a ficha e o Efeito AD&D 2.5e do item correspondente.
+
+2. Itens Rules Cyclopedia
+   - ocupa o segundo ambiente de criação;
+   - usa exclusivamente o Capítulo 16 da Rules Cyclopedia / Enciclopédia de Regras;
+   - o seletor mostra Tabela Principal e Subtabelas 1–9;
+   - possui os fluxos próprios de Poções, Pergaminhos, Varinhas/Cajados/Bastões, Anéis,
+     Itens Diversos, Armaduras/Escudos, Projéteis, Espadas e Armas Diversas;
+   - qualquer etapa pode ser manual ou aleatória;
+   - “Sortear entre TUDO” percorre o processo completo da Rules Cyclopedia;
+   - o resultado continua mostrando o Efeito AD&D 2.5e quando existe verbete correspondente.
+
+REMOVIDO DA NAVEGAÇÃO
+- A entrada isolada “Tabela 88”.
+- A nomenclatura confusa “Oficina do Livro do Mestre”.
+
+A Tabela 88 continua existindo dentro do criador AD&D 2e, exatamente como etapa inicial do
+processo do Livro do Mestre, mas não ocupa mais uma página lateral separada.
+
+VALIDAÇÃO
+- app.js: node --check OK.
+- Os dois ambientes possuem controles próprios e fontes separadas.
+- Cache do PWA atualizado para v3.5.
